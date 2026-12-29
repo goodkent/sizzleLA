@@ -21,6 +21,16 @@ window.onload = function() {
             neighborhoodLayer: { type: 'wms', url: 'https://maprouter.ksimer.workers.dev/proxy/TD/wms', layers: 'TD:mexico_colonia', nameField: 'colonia' },
             colors: { primary: '#00897B', secondary: '#00ACC1', primaryRgb: '0,137,123' }
         },
+        PV: {
+            label: 'Puerto Vallarta',
+            center: [20.637, -105.243],
+            zoom: 12,
+            dataFile: 'data/places-PV.json',
+            tileLayer: { url: 'https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors', maxZoom: 19 },
+            // Use listing-provided neighborhoods until a PV boundary layer is available.
+            phraseKey: 'MX',
+            colors: { primary: '#007F91', secondary: '#F2A65A', primaryRgb: '0,127,145' }
+        },
         HK: {
             label: 'Hong Kong',
             center: [22.3193, 114.1694],
@@ -57,6 +67,15 @@ window.onload = function() {
             neighborhoodLayer: { type: 'wms', url: 'https://maprouter.ksimer.workers.dev/proxy/TD/wms', layers: 'TD:nola_org', nameField: 'gnocdc_lab' },
             colors: { primary: '#5D4037', secondary: '#A1887F', primaryRgb: '93,64,55' }
         },
+        IS: {
+            label: 'Iceland',
+            center: [64.95, -18.65],
+            zoom: 6,
+            dataFile: 'data/places-IS.json',
+            tileLayer: { url: 'https://server.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/{z}/{y}/{x}', attribution: 'Tiles &copy; Esri &mdash; Esri, DeLorme, TomTom, Intermap, iPC, USGS, FAO, NPS, NRCAN, GeoBase, Kadaster NL, Ordnance Survey, METI, Esri China (Hong Kong), and the GIS User Community', maxZoom: 19 },
+            // No neighborhood WMS is required for a country-scale destination.
+            colors: { primary: '#22577A', secondary: '#57A9B4', primaryRgb: '34,87,122' }
+        },
         XMAS: {
             label: 'Christmas Markets',
             center: [50.5, 10.5],
@@ -74,6 +93,9 @@ window.onload = function() {
     }
 
     const cityConfig = CITY_CONFIG[getActiveCity()];
+    if (getActiveCity() === 'PV' || getActiveCity() === 'IS') {
+        document.title = 'Sizzle ' + cityConfig.label + ' - Discover Food & Fun';
+    }
 
     // Set mobile header label
     const mobileHeader = document.getElementById('mobile-header');
@@ -143,15 +165,15 @@ window.onload = function() {
         }
         
         // Create description
-        const description = `${place.description} Located in ${place.neighborhood || 'Los Angeles'}.`;
+        const description = `${place.description || ''} Located in ${place.neighborhood || cityConfig.label}.`.trim();
         
         // Update Open Graph tags
-        updateMetaTag('og:title', `${place.name} - Sizzle LA`);
+        updateMetaTag('og:title', `${place.name} - Sizzle ${cityConfig.label}`);
         updateMetaTag('og:description', description);
         updateMetaTag('og:url', window.location.href);
         
         // Update Twitter tags
-        updateMetaTag('twitter:title', `${place.name} - Sizzle LA`, true);
+        updateMetaTag('twitter:title', `${place.name} - Sizzle ${cityConfig.label}`, true);
         updateMetaTag('twitter:description', description, true);
         
         // Update SEO description
@@ -597,7 +619,7 @@ function createPopupContent(neighborhoodName = '') {
             </div>
             <div class="popup-type">${place.type.toUpperCase()}${place.cuisine ? ' • ' + place.cuisine : ''}</div>
             ${place.is_sponsored ? '<div class="popup-type" style="background: #FF6B35; margin-top: 4px;">⭐ SPONSORED</div>' : ''}
-            ${neighborhoodName ? `<div class="popup-neighborhood">📍 ${neighborhoodName}</div>` : ''}
+            ${neighborhoodName ? `<div class="popup-neighborhood">📍 ${escapeEventText(neighborhoodName)}</div>` : ''}
             <div class="popup-info" style="margin-top: 8px;">
                 ${place.phone ? `<div class="popup-info-item">📞 ${place.phone}</div>` : ''}
                 ${place.address ? `<div class="popup-info-item">📍 <a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(place.address)}" target="_blank" class="address-link" title="Open in Google Maps">${place.address}</a></div>` : ''}
@@ -625,7 +647,9 @@ function createPopupContent(neighborhoodName = '') {
     `;
 }
         // Render current favorite state on every popup open or content refresh.
-        let resolvedNeighborhood = '';
+        // Prefer an explicit listing neighborhood/region before any asynchronous layer lookup.
+        let resolvedNeighborhood = (typeof place.neighborhood === 'string' && place.neighborhood.trim())
+            || (typeof place.region === 'string' && place.region.trim()) || '';
         const layout = () => getPopupLayoutOptions(map.getSize(), mobileMapQuery.matches);
         marker.bindPopup(() => createPopupContent(resolvedNeighborhood), layout());
 
@@ -1198,7 +1222,7 @@ function getPopupLayoutOptions(size, mobile) {
     const citiesCloseBtn = document.getElementById('cities-close-btn');
     const citiesList = document.getElementById('cities-list');
 
-    const cityFlags = { LA: '🇺🇸', MX: '🇲🇽', HK: '🇭🇰', TW: '🇹🇼', SG: '🇸🇬', NOLA: '🎷', XMAS: '🎄' };
+    const cityFlags = { LA: '🇺🇸', MX: '🇲🇽', PV: '🇲🇽', HK: '🇭🇰', TW: '🇹🇼', SG: '🇸🇬', NOLA: '🎷', IS: '🇮🇸', XMAS: '🎄' };
     const activeCode = getActiveCity();
 
     Object.entries(CITY_CONFIG).forEach(([code, config]) => {
@@ -1284,9 +1308,12 @@ function getPopupLayoutOptions(size, mobile) {
             try {
                 const data = await fetch('data/phrases.json').then(r => r.json());
                 const city = getActiveCity();
-                const entry = data[city];
+                // Prefer a destination-specific phrase list; PV can reuse Mexico City's Spanish.
+                const entry = data[city] || (cityConfig.phraseKey ? data[cityConfig.phraseKey] : null);
                 if (!entry) {
-                    wordsList.innerHTML = '<p style="padding:16px;color:#888;">English is the local language — no translations needed!</p>';
+                    wordsList.innerHTML = city === 'IS'
+                        ? '<p style="padding:16px;color:#888;">Icelandic phrases are not listed yet.</p>'
+                        : '<p style="padding:16px;color:#888;">English is the local language — no translations needed!</p>';
                 } else {
                     const noteHtml = entry.note
                         ? `<div class="words-language-note">${entry.language} — ${entry.note}</div>`
