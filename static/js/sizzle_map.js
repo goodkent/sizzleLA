@@ -404,6 +404,8 @@ window.onload = function() {
     let markers = [];
     let userMarker = null;
     let allPlaces = [];
+    const markerUpdates = new WeakMap();
+    const mobileMapQuery = window.matchMedia('(max-width: 760px), (max-height: 500px) and (pointer: coarse)');
 
     // Custom icons for different place types
     const icons = {
@@ -472,175 +474,7 @@ window.onload = function() {
         });
     }
 
-    // // Display places on map
-    // function displayPlaces(places) {
-    //     // Clear existing markers
-    //     markers.forEach(marker => map.removeLayer(marker));
-    //     markers = [];
 
-    //     // Add new markers
-    //     places.forEach(place => {
-    //         // Skip places with missing coordinates
-    //         if (!place.lat || !place.lng) {
-    //             console.warn('Skipping place with missing coordinates:', place.name);
-    //             return;
-    //         }
-            
-    //         const marker = L.marker([place.lat, place.lng], {
-    //             icon: icons[place.type],
-    //             title: place.name  // Add title so we can find marker later
-    //         });
-
-    //         // Function to create popup content
-    //         function createPopupContent(neighborhoodName = '') {
-    //             const isFav = isFavorite(place.name);
-    //             const shareUrl = `${window.location.origin}${window.location.pathname}?place=${encodeURIComponent(place.name)}`;
-                
-    //             return `
-    //                 <div class="popup-content">
-    //                     <div class="popup-title">${place.name}</div>
-    //                     <div class="popup-type">${place.type.toUpperCase()}${place.cuisine ? ' • ' + place.cuisine : ''}</div>
-    //                     ${neighborhoodName ? `<div class="popup-neighborhood">📍 ${neighborhoodName}</div>` : ''}
-    //                     <div class="popup-description">${place.description}</div>
-    //                     <div class="popup-info">
-    //                         ${place.phone ? `<div class="popup-info-item">📞 ${place.phone}</div>` : ''}
-    //                         ${place.address ? `<div class="popup-info-item">📍 <a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(place.address)}" target="_blank" class="address-link" title="Open in Google Maps">${place.address}</a></div>` : ''}
-    //                         ${place.price ? `<div class="popup-info-item">💰 <span class="price-rating">${place.price}</span></div>` : ''}
-    //                         ${place.rating ? `<div class="popup-info-item"><span class="star-rating">⭐ ${place.rating}</span> ${place.ratingSource || ''}</div>` : ''}
-    //                     </div>
-    //                     <div class="popup-actions">
-    //                         <div class="popup-actions-left">
-    //                             ${place.link ? `<a href="${place.link}" target="_blank" class="popup-link">Website</a>` : ''}
-    //                         </div>
-    //                         <div class="popup-actions-right">
-    //                             <button class="popup-action-btn favorite-btn ${isFav ? 'favorited' : ''}" data-place="${place.name}" title="${isFav ? 'Remove from favorites' : 'Add to favorites'}">
-    //                                 ${isFav ? '❤️' : '🤍'}
-    //                             </button>
-    //                             <button class="popup-action-btn share-btn" data-place="${place.name}" data-url="${shareUrl}" title="Share this place">
-    //                                 📤
-    //                             </button>
-    //                         </div>
-    //                     </div>
-    //                 </div>
-    //             `;
-    //         }
-
-    //         // Bind initial popup
-    //         marker.bindPopup(createPopupContent());
-
-    //         // Query neighborhood when popup opens
-    //         marker.on('popupopen', function() {
-    //             console.log('Popup opened for:', place.name);
-    //             console.log('Querying at coordinates:', place.lat, place.lng);
-                
-    //             // Track popup open
-    //             trackEvent('place_popup_opened', {
-    //                 place_name: place.name,
-    //                 place_type: place.type,
-    //                 cuisine: place.cuisine || 'N/A'
-    //             });
-                
-    //             // Add event listeners for action buttons
-    //             setTimeout(() => {
-    //                 const favoriteBtn = document.querySelector('.favorite-btn');
-    //                 const shareBtn = document.querySelector('.share-btn');
-                    
-    //                 if (favoriteBtn) {
-    //                     favoriteBtn.addEventListener('click', function() {
-    //                         const placeName = this.dataset.place;
-    //                         const nowFavorited = toggleFavorite(placeName);
-                            
-    //                         // Update button appearance
-    //                         if (nowFavorited) {
-    //                             this.classList.add('favorited');
-    //                             this.innerHTML = '❤️';
-    //                             this.title = 'Remove from favorites';
-    //                         } else {
-    //                             this.classList.remove('favorited');
-    //                             this.innerHTML = '🤍';
-    //                             this.title = 'Add to favorites';
-    //                         }
-    //                     });
-    //                 }
-                    
-    //                 if (shareBtn) {
-    //                     shareBtn.addEventListener('click', async function() {
-    //                         const placeName = this.dataset.place;
-    //                         const shareUrl = this.dataset.url;
-                            
-    //                         trackEvent('share_clicked', {
-    //                             place_name: placeName,
-    //                             place_type: place.type
-    //                         });
-                            
-    //                         // Try Web Share API first
-    //                         if (navigator.share) {
-    //                             try {
-    //                                 await navigator.share({
-    //                                     title: `Check out ${placeName} on Sizzle LA`,
-    //                                     text: `I found this great place: ${placeName}`,
-    //                                     url: shareUrl
-    //                                 });
-    //                                 trackEvent('share_success', {
-    //                                     place_name: placeName,
-    //                                     method: 'web_share_api'
-    //                                 });
-    //                             } catch (err) {
-    //                                 if (err.name !== 'AbortError') {
-    //                                     console.log('Share failed:', err);
-    //                                 }
-    //                             }
-    //                         } else {
-    //                             // Fallback: copy to clipboard
-    //                             try {
-    //                                 await navigator.clipboard.writeText(shareUrl);
-    //                                 alert('Link copied to clipboard!');
-    //                                 trackEvent('share_success', {
-    //                                     place_name: placeName,
-    //                                     method: 'clipboard'
-    //                                 });
-    //                             } catch (err) {
-    //                                 console.error('Failed to copy:', err);
-    //                                 alert('Could not copy link. Please copy manually: ' + shareUrl);
-    //                             }
-    //                         }
-    //                     });
-    //                 }
-    //             }, 100);
-                
-    //             // Create a proper L.LatLng object for the query
-    //             const point = L.latLng(place.lat, place.lng);
-                
-    //             // Query the neighborhoods layer to find which one contains this point
-    //             neighborhoodsLayer.query()
-    //                 .contains(point)
-    //                 .run(function(error, featureCollection) {
-    //                     console.log('Query completed');
-    //                     console.log('Error:', error);
-    //                     console.log('Features found:', featureCollection);
-                        
-    //                     if (!error && featureCollection && featureCollection.features && featureCollection.features.length > 0) {
-    //                         // Get the first neighborhood found
-    //                         const feature = featureCollection.features[0];
-    //                         const neighborhoodName = feature.properties.name || feature.properties.Name || '';
-                            
-    //                         console.log('Neighborhood found:', neighborhoodName);
-                            
-    //                         if (neighborhoodName) {
-    //                             // Update popup content with neighborhood
-    //                             marker.setPopupContent(createPopupContent(neighborhoodName));
-    //                         }
-    //                     } else {
-    //                         console.log('No neighborhood found for this location');
-    //                     }
-    //                 });
-    //         });
-
-    //         marker.addTo(map);
-    //         markers.push(marker);
-    //     });
-    // }
-// Display places on map
 function displayPlaces(places) {
     // Clear existing markers
     markers.forEach(marker => map.removeLayer(marker));
@@ -663,7 +497,8 @@ function displayPlaces(places) {
             cafe: '☕',
             bar: '🍸',
             plant: '🌿',
-            vinyl: '🎵'
+            vinyl: '🎵',
+            poi: '📍'
         };
         
         const emoji = typeEmojis[place.type] || '📍';
@@ -672,7 +507,7 @@ function displayPlaces(places) {
        
         const iconHtml = `
             <div class="event-marker-wrapper ${statusClasses}">
-                ${place.is_sponsored && statusClasses.includes('deal-active') ? '<div class="sponsored-ring"></div>' : ''}
+                ${place.is_sponsored ? '<div class="sponsored-ring"></div>' : ''}
                 <div class="marker-icon" style="background: ${getTypeColor(place.type)}; color: white; width: 30px; height: 30px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 16px; border: 3px solid white; box-shadow: 0 2px 8px rgba(0,0,0,0.3); position: relative;">
                     ${emoji}
                 </div>
@@ -693,7 +528,6 @@ function displayPlaces(places) {
         });
 
         // Function to create popup content
-       // Function to create popup content
 function getMichelinBadge(recognition) {
     const STAR_SVG = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" class="michelin-star-svg"><path fill="#E42313" d="M50 2 L63 36 L99 36 L71 58 L82 92 L50 71 L18 92 L29 58 L1 36 L37 36Z"/></svg>`;
     const BIB_IMG = `<img src="https://d3h1lg3ksw6i6b.cloudfront.net/media/image/2023/10/05/44a3a4d99c9d4d3c94c103fd8553de55_Clef-MICHELIn.png" alt="Michelin Bib Gourmand" class="michelin-bib-img">`;
@@ -708,34 +542,11 @@ function getMichelinBadge(recognition) {
 
 function createPopupContent(neighborhoodName = '') {
     const isFav = isFavorite(place.name);
-    const shareUrl = `${window.location.origin}${window.location.pathname}?place=${encodeURIComponent(place.name)}`;
+    const shareUrl = `${window.location.origin}${window.location.pathname}?place=${encodeURIComponent(place.name)}#${getActiveCity()}`;
     
-    // Build event section if active
-    let eventSection = '';
-    if (place.event_start && place.event_end) {
-        const eventStatus = getEventStatus(place.event_start, place.event_end);
-        if (eventStatus) {
-            const eventTime = formatEventTime(place.event_start, place.event_end);
-            const eventColors = {
-                'starting-soon': { bg: '#FFF9E6', border: '#FFC107', text: '#8B7000' },
-                'live-now': { bg: '#E8F5E9', border: '#4CAF50', text: '#2E7D32' },
-                'ending-soon': { bg: '#FFEBEE', border: '#f44336', text: '#C62828' }
-            };
-            const colors = eventColors[eventStatus];
-            
-            eventSection = `
-                <div style="background: ${colors.bg}; border-left: 4px solid ${colors.border}; padding: 8px 10px; margin: 10px 0; border-radius: 6px;">
-                    <div style="font-size: 11px; font-weight: 700; color: ${colors.text}; text-transform: uppercase; margin-bottom: 3px;">
-                        ${eventStatus === 'starting-soon' ? '🟡 Event Starting Soon' : eventStatus === 'live-now' ? '🟢 Event Live Now' : '🔴 Event Ending Soon'}
-                    </div>
-                    ${place.event_name ? `<div style="font-size: 12px; font-weight: 600; color: #333; margin-bottom: 2px;">${place.event_name}</div>` : ''}
-                    <div style="font-size: 11px; color: #666;">${eventTime}</div>
-                    ${place.event_description ? `<div style="font-size: 11px; color: #555; margin-top: 3px;">${place.event_description}</div>` : ''}
-                </div>
-            `;
-        }
-    }
-    
+    // Build event schedule for all current and future performances.
+    const eventSection = renderVenueEvents(place);
+
     // Build deal section - show if deal exists and not expired
     let dealSection = '';
     if (place.deal_title || place.deal_description) {
@@ -744,7 +555,7 @@ function createPopupContent(neighborhoodName = '') {
         if (place.deal_end) {
             const now = new Date();
             const dealEnd = new Date(place.deal_end);
-            dealExpired = now > dealEnd;
+            dealExpired = now >= dealEnd;
         }
         
         // Show deal if not expired (or no end date = always active)
@@ -780,19 +591,13 @@ function createPopupContent(neighborhoodName = '') {
     
     return `
         <div class="popup-content">
-            ${place.image ? `<div class="popup-image"><img src="${place.image}" alt="${place.name}" loading="lazy"></div>` : ''}
             <div class="popup-title-row">
-                <div class="popup-title">${place.name}</div>
+                <div class="popup-title">${escapeEventText(place.name)}</div>
                 ${place.michelin ? getMichelinBadge(place.michelin) : ''}
             </div>
             <div class="popup-type">${place.type.toUpperCase()}${place.cuisine ? ' • ' + place.cuisine : ''}</div>
             ${place.is_sponsored ? '<div class="popup-type" style="background: #FF6B35; margin-top: 4px;">⭐ SPONSORED</div>' : ''}
             ${neighborhoodName ? `<div class="popup-neighborhood">📍 ${neighborhoodName}</div>` : ''}
-            <div class="popup-description" style="margin-bottom: 8px;">${place.description}</div>
-            
-            ${eventSection}
-            ${dealSection}
-            
             <div class="popup-info" style="margin-top: 8px;">
                 ${place.phone ? `<div class="popup-info-item">📞 ${place.phone}</div>` : ''}
                 ${place.address ? `<div class="popup-info-item">📍 <a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(place.address)}" target="_blank" class="address-link" title="Open in Google Maps">${place.address}</a></div>` : ''}
@@ -804,28 +609,87 @@ function createPopupContent(neighborhoodName = '') {
                     ${place.link ? `<a href="${place.link}" target="_blank" class="popup-link">Website</a>` : ''}
                 </div>
                 <div class="popup-actions-right">
-                    <button type="button" class="popup-action-btn favorite-btn ${isFav ? 'favorited' : ''}" aria-pressed="${isFav}" title="${isFav ? 'Remove from favorites' : 'Add to favorites'}">
+                    <button type="button" class="popup-action-btn favorite-btn ${isFav ? 'favorited' : ''}" aria-pressed="${isFav}" aria-label="${isFav ? 'Remove from favorites' : 'Add to favorites'}" title="${isFav ? 'Remove from favorites' : 'Add to favorites'}">
                         ${isFav ? '❤️' : '🤍'}
                     </button>
-                    <button type="button" class="popup-action-btn share-btn" data-url="${shareUrl}" title="Share this place">
+                    <button type="button" class="popup-action-btn share-btn" data-url="${shareUrl}" aria-label="Share this place" title="Share this place">
                         📤
                     </button>
                 </div>
             </div>
+            ${eventSection}
+            ${dealSection}
+            ${place.image ? `<div class="popup-image"><img src="${place.image}" alt="${escapeEventText(place.name)}" loading="lazy"></div>` : ''}
+            <div class="popup-description">${place.description || ''}</div>
         </div>
     `;
 }
         // Render current favorite state on every popup open or content refresh.
         let resolvedNeighborhood = '';
-        marker.bindPopup(() => createPopupContent(resolvedNeighborhood));
+        const layout = () => getPopupLayoutOptions(map.getSize(), mobileMapQuery.matches);
+        marker.bindPopup(() => createPopupContent(resolvedNeighborhood), layout());
+
+        // Refresh popup content only when necessary; preserve scroll position
+        // and the delegated favorite/share click handlers on its stable root.
+        function refreshPopup(preserveScroll = true, autoPan = false) {
+            if (!marker.isPopupOpen()) return;
+            const popup = marker.getPopup();
+            const root = popup.getElement();
+            const oldContent = root && root.querySelector('.leaflet-popup-content');
+            const scrollTop = preserveScroll && oldContent ? oldContent.scrollTop : 0;
+            // An event-status update or late neighborhood response should not
+            // pull the map back while the user is exploring. Re-pan only on
+            // opening or an actual change to the map's size.
+            const originalAutoPan = popup.options.autoPan;
+            popup.options.autoPan = autoPan;
+            try {
+                popup.update();
+            } finally {
+                popup.options.autoPan = originalAutoPan;
+            }
+            const content = root && root.querySelector('.leaflet-popup-content');
+            if (content) {
+                content.scrollTop = scrollTop;
+                content.setAttribute('tabindex', '0');
+                content.setAttribute('aria-label', 'Place details and events');
+                content.setAttribute('role', 'region');
+            }
+        }
 
         function updatePopupNeighborhood(neighborhoodName) {
             if (!neighborhoodName || neighborhoodName === resolvedNeighborhood) return;
             resolvedNeighborhood = neighborhoodName;
-            if (marker.isPopupOpen()) {
-                marker.getPopup().update();
-            }
+            refreshPopup();
         }
+
+        let lastSignature = '';
+        const eventRefresh = (now = Date.now(), refreshOpen = true) => {
+            const state = getVenueEventState(place, now);
+            const classes = getEventClasses(place, now, state);
+            const wrapper = marker.getElement()?.querySelector('.event-marker-wrapper');
+            if (wrapper) {
+                for (const cls of ['starting-soon', 'live-now', 'ending-soon', 'deal-active', 'sponsored']) {
+                    const enabled = classes.split(' ').includes(cls);
+                    if (wrapper.classList.contains(cls) !== enabled) wrapper.classList.toggle(cls, enabled);
+                }
+            }
+            const dealExpired = place.deal_end ? now >= Date.parse(place.deal_end) : false;
+            const signature = JSON.stringify([classes, dealExpired, state.upcoming.map(e => [e.name, e.start, e.end, e.stage, e.status])]);
+            if (signature !== lastSignature) {
+                lastSignature = signature;
+                if (refreshOpen) refreshPopup();
+            }
+        };
+        markerUpdates.set(marker, {
+            refresh: eventRefresh,
+            resize: () => {
+                const popup = marker.getPopup();
+                const next = layout();
+                const changed = ['maxWidth', 'minWidth', 'maxHeight'].some(key => popup.options[key] !== next[key]);
+                Object.assign(popup.options, next);
+                if (changed) refreshPopup(true, true);
+            }
+        });
 
         // Delegate actions to the stable popup container, not the replaceable
         // buttons. Both WMS and Esri neighborhood responses can replace the HTML.
@@ -850,6 +714,7 @@ function createPopupContent(neighborhoodName = '') {
                 favoriteBtn.textContent = nowFavorited ? '❤️' : '🤍';
                 favoriteBtn.title = nowFavorited ? 'Remove from favorites' : 'Add to favorites';
                 favoriteBtn.setAttribute('aria-pressed', String(nowFavorited));
+                favoriteBtn.setAttribute('aria-label', favoriteBtn.title);
 
                 // Keep the currently displayed Favorites list in sync.
                 const activeFilter = document.querySelector('.filter-btn.active');
@@ -911,6 +776,10 @@ marker.on('popupopen', function(event) {
     // Idempotent even when Leaflet reuses this popup element on subsequent opens.
     popupElement.removeEventListener('click', handlePopupAction);
     popupElement.addEventListener('click', handlePopupAction);
+    // Layout may have changed since marker creation (rotation, filters, browser bars).
+    Object.assign(event.popup.options, layout());
+    eventRefresh(Date.now(), false);
+    refreshPopup(false, true);
 
     console.log('Popup opened for:', place.name);
     console.log('Querying at coordinates:', place.lat, place.lng);
@@ -988,6 +857,7 @@ marker.on('popupopen', function(event) {
         
         marker.addTo(map);
         markers.push(marker);
+        eventRefresh(Date.now(), false);
     });
 }
 
@@ -1016,12 +886,18 @@ function formatEventTime(startTime, endTime) {
 }
     // Filter functionality
     document.querySelectorAll('.filter-btn').forEach(btn => {
+        btn.setAttribute('aria-label', btn.textContent.trim());
+        btn.setAttribute('aria-pressed', String(btn.classList.contains('active')));
         btn.addEventListener('click', (e) => {
             // Update active state
-            document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
-            e.target.classList.add('active');
+            document.querySelectorAll('.filter-btn').forEach(b => {
+                b.classList.remove('active');
+                b.setAttribute('aria-pressed', 'false');
+            });
+            e.currentTarget.classList.add('active');
+            e.currentTarget.setAttribute('aria-pressed', 'true');
 
-            const filterType = e.target.dataset.type;
+            const filterType = e.currentTarget.dataset.type;
             console.log('Filter clicked:', filterType); // Debug log
             
             // Track filter usage
@@ -1042,8 +918,9 @@ function formatEventTime(startTime, endTime) {
                 console.log('Cuisine filter hidden'); // Debug log
             }
 
-            // Filter places
+            // Filter places, then recompute the space available for popups.
             filterPlaces();
+            scheduleMapResize();
         });
     });
 
@@ -1081,56 +958,169 @@ function formatEventTime(startTime, endTime) {
         displayPlaces(filtered);
     };
 
-// Helper function to determine event/deal status
-function getEventStatus(eventStart, eventEnd) {
-    const now = new Date();
-    const start = new Date(eventStart);
-    const end = new Date(eventEnd);
-    
-    const timeUntilStart = (start - now) / 1000 / 60; // minutes
-    const timeUntilEnd = (end - now) / 1000 / 60; // minutes
-    
-    if (now >= start && now <= end) {
-        // Event is live
-        if (timeUntilEnd <= 30) {
-            return 'ending-soon';
+// Event handling: array-backed schedules, with compatibility for legacy records.
+function eventDate(value, timeZone) {
+    if (typeof value !== 'string' || !value.trim()) return NaN;
+    const local = value.trim().match(/^(\d{4})-(\d{2})-(\d{2})T(\d{2}):(\d{2})(?::(\d{2}))?$/);
+    // ISO timestamps with an offset are unambiguous. Retain the original
+    // device-local interpretation of zone-less legacy event/deal timestamps.
+    if (!local || !timeZone) return Date.parse(value);
+    // Support an explicitly named venue timezone even for offset-free input.
+    try {
+        const [, year, month, day, hour, minute, second = '0'] = local;
+        const wanted = Date.UTC(+year, +month - 1, +day, +hour, +minute, +second);
+        const fmt = new Intl.DateTimeFormat('en-GB', {
+            timeZone, year: 'numeric', month: '2-digit', day: '2-digit',
+            hour: '2-digit', minute: '2-digit', second: '2-digit', hourCycle: 'h23'
+        });
+        let guess = wanted;
+        let actual;
+        for (let i = 0; i < 4; i++) {
+            const parts = Object.fromEntries(fmt.formatToParts(guess).map(p => [p.type, p.value]));
+            actual = Date.UTC(+parts.year, +parts.month - 1, +parts.day, +parts.hour, +parts.minute, +parts.second);
+            if (actual === wanted) return guess;
+            guess += wanted - actual;
         }
-        return 'live-now';
-    } else if (timeUntilStart > 0 && timeUntilStart <= 120) {  // Changed from 30 to 120 (2 hours)
-        return 'starting-soon';
+        return NaN; // nonexistent local time (e.g., spring DST change)
+    } catch (_) {
+        return NaN;
     }
-    
+}
+
+function normalizeVenueEvents(venue) {
+    const normalize = raw => {
+        if (!raw || typeof raw !== 'object') return null;
+        const timeZone = typeof raw.event_timezone === 'string' ? raw.event_timezone : '';
+        const start = eventDate(raw.event_start, timeZone);
+        const end = eventDate(raw.event_end, timeZone);
+        if (!Number.isFinite(start) || !Number.isFinite(end) || end <= start) return null;
+        return {
+            name: typeof raw.event_name === 'string' && raw.event_name.trim() ? raw.event_name.trim() : 'Live event',
+            start, end, timeZone,
+            description: typeof raw.event_description === 'string' ? raw.event_description : '',
+            stage: typeof raw.event_venue === 'string' ? raw.event_venue : '',
+            estimatedEnd: raw.event_end_estimated === true
+        };
+    };
+    let events = Array.isArray(venue.events) ? venue.events.map(normalize).filter(Boolean) : [];
+    // Do not count the mirrored top-level event again when an array is present.
+    if (!events.length) {
+        const legacy = normalize(venue);
+        if (legacy) events = [legacy];
+    }
+    const seen = new Set();
+    return events.filter(event => {
+        const key = JSON.stringify([event.name, event.start, event.end, event.stage]);
+        if (seen.has(key)) return false;
+        seen.add(key);
+        return true;
+    }).sort((a, b) => a.start - b.start || a.end - b.end);
+}
+
+function statusForTimes(start, end, now = Date.now()) {
+    if (!Number.isFinite(start) || !Number.isFinite(end) || end <= start || now >= end) return null;
+    if (now >= start) return end - now <= 30 * 60000 ? 'ending-soon' : 'live-now';
+    if (start - now <= 120 * 60000) return 'starting-soon';
     return null;
 }
 
-// When creating markers, wrap them with status classes
-function createEventMarker(venue) {
-    const iconHtml = `<div class="event-marker-wrapper ${getEventClasses(venue)}">
-        ${venue.emoji || '📍'}
-    </div>`;
-    
-    // ... rest of marker creation
+function getEventStatus(eventStart, eventEnd, now = Date.now()) {
+    return statusForTimes(eventDate(eventStart), eventDate(eventEnd), now);
 }
 
-function getEventClasses(venue) {
+function getVenueEventState(venue, now = Date.now()) {
+    const upcoming = normalizeVenueEvents(venue)
+        .filter(event => event.end > now)
+        .map(event => ({ ...event, status: statusForTimes(event.start, event.end, now) || 'upcoming' }));
+    // A venue with another ongoing show remains live, even if one show is ending.
+    const status = ['live-now', 'ending-soon', 'starting-soon']
+        .find(candidate => upcoming.some(event => event.status === candidate)) || null;
+    return { upcoming, status };
+}
+
+function getEventClasses(venue, now = Date.now(), eventState = getVenueEventState(venue, now)) {
     const classes = [];
-    
-    // Check event status
-    if (venue.event_start && venue.event_end) {
-        const status = getEventStatus(venue.event_start, venue.event_end);
-        if (status) classes.push(status);
-    }
-    
-    // Check deal status
+    if (eventState.status) classes.push(eventState.status);
     if (venue.deal_start && venue.deal_end) {
-        const dealStatus = getEventStatus(venue.deal_start, venue.deal_end);
-        if (dealStatus === 'live-now') classes.push('deal-active');
+        const dealStatus = getEventStatus(venue.deal_start, venue.deal_end, now);
+        if (dealStatus === 'live-now' || dealStatus === 'ending-soon') classes.push('deal-active');
     }
-    
-    // Check sponsored status
     if (venue.is_sponsored) classes.push('sponsored');
-    
     return classes.join(' ');
+}
+
+function escapeEventText(value) {
+    return String(value ?? '').replace(/[&<>"']/g, c => ({
+        '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+    })[c]);
+}
+
+function formatVenueDateTime(time, timeZone, options) {
+    // IANA timezone identifiers are optional; invalid labels fall back safely.
+    try {
+        return new Intl.DateTimeFormat('en-US', { ...options, ...(timeZone ? { timeZone } : {}) }).format(time);
+    } catch (_) {
+        return new Intl.DateTimeFormat('en-US', options).format(time);
+    }
+}
+
+function renderVenueEvents(venue, now = Date.now()) {
+    const { upcoming } = getVenueEventState(venue, now);
+    if (!upcoming.length) return '';
+    const labels = {
+        'live-now': 'Live now',
+        'ending-soon': 'Ending soon',
+        'starting-soon': 'Starting soon',
+        'upcoming': 'Upcoming'
+    };
+    const dateOptions = { weekday: 'short', month: 'short', day: 'numeric' };
+    const clockOptions = { hour: 'numeric', minute: '2-digit', hour12: true, timeZoneName: 'short' };
+    let lastDate = '';
+    const items = upcoming.map(event => {
+        const date = formatVenueDateTime(event.start, event.timeZone, dateOptions);
+        const endDate = formatVenueDateTime(event.end, event.timeZone, dateOptions);
+        const heading = date !== lastDate ? '<h4 class="popup-schedule-date">' + escapeEventText(date) + '</h4>' : '';
+        lastDate = date;
+        const range = formatVenueDateTime(event.start, event.timeZone, clockOptions)
+            + ' – ' + (event.estimatedEnd ? 'est. ' : '')
+            + (endDate !== date ? endDate + ' ' : '')
+            + formatVenueDateTime(event.end, event.timeZone, clockOptions);
+        // The common WWOZ estimate explanation is displayed once per popup.
+        const description = event.description.startsWith('Start time published by WWOZ. End time estimated')
+            ? '' : event.description;
+        return heading + '<article class="popup-schedule-event ' + event.status + '">'
+            + '<div class="popup-schedule-status">' + labels[event.status] + '</div>'
+            + '<div class="popup-schedule-name">' + escapeEventText(event.name) + '</div>'
+            + '<div class="popup-schedule-time">' + escapeEventText(range) + '</div>'
+            + (event.stage && event.stage !== venue.name ? '<div class="popup-schedule-stage">' + escapeEventText(event.stage) + '</div>' : '')
+            + (description ? '<div class="popup-schedule-description">' + escapeEventText(description) + '</div>' : '')
+            + '</article>';
+    }).join('');
+    const note = upcoming.some(event => event.estimatedEnd)
+        ? '<p class="popup-schedule-note">End times marked “est.” are estimates; confirm with the venue.</p>' : '';
+    return '<section class="popup-schedule" aria-label="Upcoming performances">'
+        + '<h3 class="popup-schedule-heading">Events <span>' + upcoming.length + '</span></h3>'
+        + note + items + '</section>';
+}
+
+// Size the popup from the actual map area, not the screen height. Mobile
+// reserves ~42% of the portrait map vertically for panning; short landscape
+// uses more height while retaining open space at the sides.
+function getPopupLayoutOptions(size, mobile) {
+    const width = Math.max(1, size.x);
+    const height = Math.max(1, size.y);
+    const maxWidth = Math.max(110, Math.min(mobile ? 340 : 360, width - (mobile ? 50 : 70)));
+    // Short landscape maps have plenty of space alongside the popup; allow
+    // a taller body so the fixed close area doesn't swallow the content.
+    const heightRatio = mobile ? (width >= 600 && height < 320 ? 0.82 : 0.58) : 1;
+    const maxHeight = Math.max(24, Math.min(mobile ? 420 : 480,
+        Math.floor(height * heightRatio) - (mobile ? 78 : 100)));
+    return {
+        maxWidth, minWidth: Math.min(mobile ? 195 : 250, maxWidth), maxHeight,
+        autoPan: true, autoPanPadding: [mobile ? 9 : 16, mobile ? 9 : 16],
+        keepInView: false, closeButton: true, closeOnClick: true,
+        className: 'sizzle-place-popup'
+    };
 }
 
 
@@ -1399,8 +1389,59 @@ function getEventClasses(venue) {
     // Load places on page load
     loadPlaces();
 
-    // On mobile the map is position:absolute — tell Leaflet after layout settles
-    setTimeout(() => map.invalidateSize(), 100);
+    // The map occupies space between the mobile header and navigation.
+    // Observe its actual dimensions, including cuisine dropdown and fold/rotation.
+    let resizeFrame = 0;
+    function scheduleMapResize() {
+        if (resizeFrame) return;
+        resizeFrame = requestAnimationFrame(() => {
+            resizeFrame = 0;
+            map.invalidateSize({ pan: false, debounceMoveend: true });
+            markers.forEach(marker => markerUpdates.get(marker)?.resize());
+        });
+    }
+
+    function updateVisualViewport() {
+        const viewport = window.visualViewport;
+        // Do not re-layout the whole document during accessibility pinch zoom.
+        if (viewport && Math.abs(viewport.scale - 1) < 0.01) {
+            root.style.setProperty('--sizzle-visual-height', Math.round(viewport.height) + 'px');
+        }
+        scheduleMapResize();
+    }
+
+    if ('ResizeObserver' in window) {
+        const observer = new ResizeObserver(scheduleMapResize);
+        observer.observe(document.getElementById('map'));
+    }
+    window.addEventListener('resize', updateVisualViewport, { passive: true });
+    window.addEventListener('orientationchange', updateVisualViewport, { passive: true });
+    window.visualViewport?.addEventListener('resize', updateVisualViewport, { passive: true });
+    updateVisualViewport();
+
+    const cityNav = document.getElementById('cities-nav-btn');
+    cityNav.setAttribute('aria-label', 'Switch destination');
+    document.getElementById('cuisine-filter').setAttribute('aria-label', 'Filter restaurants by cuisine');
+
+    // Refresh only event/deal states on markers. No full map redraw, so the
+    // current pan/zoom, popup, favorites, and filter remain in place.
+    function refreshVisibleEvents() {
+        const now = Date.now();
+        markers.forEach(marker => markerUpdates.get(marker)?.refresh(now));
+    }
+    setInterval(() => {
+        if (!document.hidden) refreshVisibleEvents();
+    }, 30000);
+    document.addEventListener('visibilitychange', () => {
+        if (!document.hidden) {
+            refreshVisibleEvents();
+            updateVisualViewport();
+        }
+    });
+    window.addEventListener('pageshow', () => {
+        refreshVisibleEvents();
+        updateVisualViewport();
+    });
     
     // Use Leaflet events instead of arbitrary delays
     // This runs after map tiles have loaded
