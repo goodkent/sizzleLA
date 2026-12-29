@@ -184,22 +184,50 @@ window.onload = function() {
     showCookieBanner();
 
     // Favorites Management
-    const favorites = new Set(JSON.parse(localStorage.getItem('sizzleFavorites') || '[]'));
+    function loadFavorites() {
+        try {
+            const stored = JSON.parse(localStorage.getItem('sizzleFavorites') || '[]');
+            if (!Array.isArray(stored)) {
+                throw new Error('Invalid favorites data');
+            }
+            return new Set(stored.filter(name => typeof name === 'string'));
+        } catch (error) {
+            console.warn('Could not read saved favorites:', error);
+            return new Set();
+        }
+    }
 
-    function saveFavorites() {
-        localStorage.setItem('sizzleFavorites', JSON.stringify([...favorites]));
+    const favorites = loadFavorites();
+
+    function saveFavorites(nextFavorites) {
+        localStorage.setItem('sizzleFavorites', JSON.stringify([...nextFavorites]));
     }
 
     function toggleFavorite(placeName) {
-        if (favorites.has(placeName)) {
-            favorites.delete(placeName);
-            trackEvent('favorite_removed', { place_name: placeName });
+        // Persist first; do not show a favorite that could not be saved.
+        const nextFavorites = new Set(favorites);
+        const nowFavorited = !nextFavorites.has(placeName);
+        if (nowFavorited) {
+            nextFavorites.add(placeName);
         } else {
-            favorites.add(placeName);
-            trackEvent('favorite_added', { place_name: placeName });
+            nextFavorites.delete(placeName);
         }
-        saveFavorites();
-        return favorites.has(placeName);
+        saveFavorites(nextFavorites);
+
+        if (nowFavorited) {
+            favorites.add(placeName);
+        } else {
+            favorites.delete(placeName);
+        }
+        // An analytics failure should never prevent saving a favorite.
+        try {
+            trackEvent(nowFavorited ? 'favorite_added' : 'favorite_removed', {
+                place_name: placeName
+            });
+        } catch (error) {
+            console.warn('Favorite analytics failed:', error);
+        }
+        return nowFavorited;
     }
 
     function isFavorite(placeName) {
@@ -776,10 +804,10 @@ function createPopupContent(neighborhoodName = '') {
                     ${place.link ? `<a href="${place.link}" target="_blank" class="popup-link">Website</a>` : ''}
                 </div>
                 <div class="popup-actions-right">
-                    <button class="popup-action-btn favorite-btn ${isFav ? 'favorited' : ''}" data-place="${place.name}" title="${isFav ? 'Remove from favorites' : 'Add to favorites'}">
+                    <button type="button" class="popup-action-btn favorite-btn ${isFav ? 'favorited' : ''}" aria-pressed="${isFav}" title="${isFav ? 'Remove from favorites' : 'Add to favorites'}">
                         ${isFav ? '❤️' : '🤍'}
                     </button>
-                    <button class="popup-action-btn share-btn" data-place="${place.name}" data-url="${shareUrl}" title="Share this place">
+                    <button type="button" class="popup-action-btn share-btn" data-url="${shareUrl}" title="Share this place">
                         📤
                     </button>
                 </div>
@@ -787,14 +815,106 @@ function createPopupContent(neighborhoodName = '') {
         </div>
     `;
 }
-        // Bind initial popup
-        marker.bindPopup(createPopupContent());
+        // Render current favorite state on every popup open or content refresh.
+        let resolvedNeighborhood = '';
+        marker.bindPopup(() => createPopupContent(resolvedNeighborhood));
 
-       // Query neighborhood when popup opens
-marker.on('popupopen', function() {
+        function updatePopupNeighborhood(neighborhoodName) {
+            if (!neighborhoodName || neighborhoodName === resolvedNeighborhood) return;
+            resolvedNeighborhood = neighborhoodName;
+            if (marker.isPopupOpen()) {
+                marker.getPopup().update();
+            }
+        }
+
+        // Delegate actions to the stable popup container, not the replaceable
+        // buttons. Both WMS and Esri neighborhood responses can replace the HTML.
+        async function handlePopupAction(event) {
+            if (!(event.target instanceof Element)) return;
+
+            const favoriteBtn = event.target.closest('.favorite-btn');
+            if (favoriteBtn) {
+                event.preventDefault();
+                event.stopPropagation();
+
+                let nowFavorited;
+                try {
+                    nowFavorited = toggleFavorite(place.name);
+                } catch (error) {
+                    console.error('Could not save favorite:', error);
+                    alert('Could not save your favorite. Please check that browser storage is available.');
+                    return;
+                }
+
+                favoriteBtn.classList.toggle('favorited', nowFavorited);
+                favoriteBtn.textContent = nowFavorited ? '❤️' : '🤍';
+                favoriteBtn.title = nowFavorited ? 'Remove from favorites' : 'Add to favorites';
+                favoriteBtn.setAttribute('aria-pressed', String(nowFavorited));
+
+                // Keep the currently displayed Favorites list in sync.
+                const activeFilter = document.querySelector('.filter-btn.active');
+                if (!nowFavorited && activeFilter && activeFilter.dataset.type === 'favorites') {
+                    filterPlaces();
+                }
+                return;
+            }
+
+            const shareBtn = event.target.closest('.share-btn');
+            if (!shareBtn) return;
+            event.preventDefault();
+            event.stopPropagation();
+
+            const placeName = place.name;
+            const shareUrl = shareBtn.dataset.url;
+
+            trackEvent('share_clicked', {
+                place_name: placeName,
+                place_type: place.type
+            });
+
+            // Try Web Share API first
+            if (navigator.share) {
+                try {
+                    await navigator.share({
+                        title: `Check out ${placeName} on Sizzle LA`,
+                        text: `I found this great place: ${placeName}`,
+                        url: shareUrl
+                    });
+                    trackEvent('share_success', {
+                        place_name: placeName,
+                        method: 'web_share_api'
+                    });
+                } catch (err) {
+                    if (err.name !== 'AbortError') {
+                        console.log('Share failed:', err);
+                    }
+                }
+            } else {
+                // Fallback: copy to clipboard
+                try {
+                    await navigator.clipboard.writeText(shareUrl);
+                    alert('Link copied to clipboard!');
+                    trackEvent('share_success', {
+                        place_name: placeName,
+                        method: 'clipboard'
+                    });
+                } catch (err) {
+                    console.error('Failed to copy:', err);
+                    alert('Could not copy link. Please copy manually: ' + shareUrl);
+                }
+            }
+        }
+
+        // Query neighborhood when popup opens.
+marker.on('popupopen', function(event) {
+    const popupElement = event.popup.getElement();
+    // Idempotent even when Leaflet reuses this popup element on subsequent opens.
+    popupElement.removeEventListener('click', handlePopupAction);
+    popupElement.addEventListener('click', handlePopupAction);
+
     console.log('Popup opened for:', place.name);
     console.log('Querying at coordinates:', place.lat, place.lng);
-    
+
     // Track popup open
     trackEvent('place_popup_opened', {
         place_name: place.name,
@@ -802,75 +922,7 @@ marker.on('popupopen', function() {
         cuisine: place.cuisine || 'N/A',
         source: 'map_click'
     });
-    
-    // Add event listeners for action buttons
-    setTimeout(() => {
-        const favoriteBtn = document.querySelector('.favorite-btn');
-        const shareBtn = document.querySelector('.share-btn');
-        
-        if (favoriteBtn) {
-            favoriteBtn.addEventListener('click', function() {
-                const placeName = this.dataset.place;
-                const nowFavorited = toggleFavorite(placeName);
-                
-                // Update button appearance
-                if (nowFavorited) {
-                    this.classList.add('favorited');
-                    this.innerHTML = '❤️';
-                    this.title = 'Remove from favorites';
-                } else {
-                    this.classList.remove('favorited');
-                    this.innerHTML = '🤍';
-                    this.title = 'Add to favorites';
-                }
-            });
-        }
-        
-        if (shareBtn) {
-            shareBtn.addEventListener('click', async function() {
-                const placeName = this.dataset.place;
-                const shareUrl = this.dataset.url;
-                
-                trackEvent('share_clicked', {
-                    place_name: placeName,
-                    place_type: place.type
-                });
-                
-                // Try Web Share API first
-                if (navigator.share) {
-                    try {
-                        await navigator.share({
-                            title: `Check out ${placeName} on Sizzle LA`,
-                            text: `I found this great place: ${placeName}`,
-                            url: shareUrl
-                        });
-                        trackEvent('share_success', {
-                            place_name: placeName,
-                            method: 'web_share_api'
-                        });
-                    } catch (err) {
-                        if (err.name !== 'AbortError') {
-                            console.log('Share failed:', err);
-                        }
-                    }
-                } else {
-                    // Fallback: copy to clipboard
-                    try {
-                        await navigator.clipboard.writeText(shareUrl);
-                        alert('Link copied to clipboard!');
-                        trackEvent('share_success', {
-                            place_name: placeName,
-                            method: 'clipboard'
-                        });
-                    } catch (err) {
-                        console.error('Failed to copy:', err);
-                        alert('Could not copy link. Please copy manually: ' + shareUrl);
-                    }
-                }
-            });
-        }
-    }, 100);
-    
+
     // Create a proper L.LatLng object for the query
     const point = L.latLng(place.lat, place.lng);
     
@@ -895,7 +947,7 @@ marker.on('popupopen', function() {
                         || feature.properties[key[0].toUpperCase() + key.slice(1)]
                         || '';
                     console.log('Neighborhood found:', neighborhoodName);
-                    if (neighborhoodName) marker.setPopupContent(createPopupContent(neighborhoodName));
+                    updatePopupNeighborhood(neighborhoodName);
                 } else {
                     console.log('No neighborhood found for this location');
                 }
@@ -925,7 +977,7 @@ marker.on('popupopen', function() {
                 if (fc.features && fc.features.length > 0 && fc.features[0].properties) {
                     const neighborhoodName = fc.features[0].properties[nl.nameField] || '';
                     console.log('Neighborhood found:', neighborhoodName);
-                    if (neighborhoodName) marker.setPopupContent(createPopupContent(neighborhoodName));
+                    updatePopupNeighborhood(neighborhoodName);
                 } else {
                     console.log('No neighborhood found for this location');
                 }
