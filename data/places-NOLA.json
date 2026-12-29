@@ -4738,5 +4738,41 @@
     "coordinateSource": "City of New Orleans Site Address Point",
     "coordinateSourceUrl": "https://gis.nola.gov/arcgis/rest/services/Address/SiteAddressPoint/MapServer/0",
     "coordinateMatchedAddress": "2227 Saint Claude Avenue"
+  },
+  {
+    "name": "Chart Room",
+    "type": "bar",
+    "lat": 29.954297,
+    "lng": -90.066555,
+    "description": "Unpretentious French Quarter corner bar at Chartres and Bienville streets, known for inexpensive drinks, an old-school jukebox and a mix of locals and visitors. A relaxed spot for a late-night drink; bring cash.",
+    "address": "300 Chartres St, New Orleans, LA 70130",
+    "neighborhood": "French Quarter",
+    "phone": "(504) 522-1708",
+    "price": "$",
+    "link": "https://www.explorelouisiana.com/nightlife/chart-room",
+    "coordinateSource": "City of New Orleans Site Address Point",
+    "coordinateSourceUrl": "https://gis.nola.gov/arcgis/rest/services/Address/SiteAddressPoint/MapServer/0",
+    "coordinateMatchedAddress": "300 Chartres Street",
+    "auditDate": "2026-12-28",
+    "verificationUrl": "https://www.explorelouisiana.com/nightlife/chart-room",
+    "operatingStatus": "open_reported"
+  },
+  {
+    "name": "Hampton Inn & Suites New Orleans-Convention Center",
+    "type": "poi",
+    "lat": 29.940016,
+    "lng": -90.064744,
+    "description": "Warehouse District hotel across from the Ernest N. Morial Convention Center, with guest rooms and suites, complimentary hot breakfast, an outdoor pool and convenient access to the cruise terminals.",
+    "address": "1201 Convention Center Blvd, New Orleans, LA 70130",
+    "neighborhood": "Warehouse District",
+    "phone": "(504) 566-9990",
+    "link": "https://www.hilton.com/en/hotels/msylahx-hampton-suites-new-orleans-convention-center/",
+    "coordinateSource": "City of New Orleans Site Address Point",
+    "coordinateSourceUrl": "https://gis.nola.gov/arcgis/rest/services/Address/SiteAddressPoint/MapServer/0",
+    "coordinateMatchedAddress": "1201 Convention Center Boulevard",
+    "coordinateNote": "Current municipal parcel address point; not a surveyed hotel entrance.",
+    "auditDate": "2026-12-28",
+    "verificationUrl": "https://www.hilton.com/en/hotels/msylahx-hampton-suites-new-orleans-convention-center/hotel-location/",
+    "operatingStatus": "open_reported"
   }
 ]
