@@ -158,5 +158,79 @@
       "description": "The Supertree Grove's free OCBC Garden Rhapsody light show at 7:45 and 8:45pm is one of the great free spectacles in Asia. This guided evening walks the whole gardens, explains the engineering, and gets you the best spots before the crowds.",
       "url": "https://www.getyourguide.com/singapore-l6/"
     }
+  ],
+  "NOLA": [
+    {
+      "provider": "Doctor Gumbo Tours",
+      "name": "Food History Tour",
+      "description": "Three-hour walking experience in the French Quarter exploring regional cuisine through tastings. Vegetarian option available on request; check dietary needs before booking.",
+      "url": "https://doctorgumbo.com/tours/food-history-tour-in-new-orleans/"
+    },
+    {
+      "provider": "Doctor Gumbo Tours",
+      "name": "Cocktail History Tour",
+      "description": "Discover the stories behind the city's classic cocktails while visiting historic drinking spots. Age 21+; mocktail option available.",
+      "url": "https://doctorgumbo.com/tours/cocktail-history-tour-in-new-orleans/"
+    },
+    {
+      "provider": "New Orleans School of Cooking",
+      "name": "Cajun & Creole Cooking Demonstration",
+      "description": "Watch local chefs prepare regional dishes, learn culinary history and enjoy the results. A seated experience rather than a walking tour.",
+      "url": "https://neworleansschoolofcooking.com/classes/group-demonstrations/"
+    },
+    {
+      "provider": "Friends of the Cabildo",
+      "name": "French Quarter Walking Tour",
+      "description": "Museum-affiliated, two-hour guided walk connecting local architecture, history and folklore. Proceeds support Louisiana State Museum programs.",
+      "url": "https://friendsofthecabildo.org/tour-info-and-bookings/"
+    },
+    {
+      "provider": "Abel Tours",
+      "name": "New Orleans Music & Heritage Tour",
+      "description": "A music-focused walk connecting recording history, landmark venues, jazz, blues and Congo Square, with musical excerpts. Contact the operator for tour times.",
+      "url": "https://www.abeltours.com/music-tour/"
+    },
+    {
+      "provider": "French Quarter Phantoms",
+      "name": "Tour Tremé",
+      "description": "Explore Tremé's Black and Creole cultural heritage, the role of Congo Square and the neighborhood's influence on New Orleans music.",
+      "url": "https://www.frenchquarterphantoms.com/tour/treme"
+    },
+    {
+      "provider": "Know NOLA Tours",
+      "name": "African Heritage French Quarter Walking Tour",
+      "description": "A locally led two-hour walk examining the African diaspora's contributions to the city's culture, including part of Tremé. By appointment.",
+      "url": "https://www.knownolatours.com/tours/"
+    },
+    {
+      "provider": "Two Chicks Walking Tours",
+      "name": "Garden District Walking Tour",
+      "description": "Two-hour walk through historic residential streets covering 19th-century architecture, cultural history and urban enslavement.",
+      "url": "https://www.twochickswalkingtours.com/new-orleans-garden-district-walking-tours"
+    },
+    {
+      "provider": "Save Our Cemeteries",
+      "name": "Lafayette Cemetery No. 1",
+      "description": "A preservation-focused guided exploration of aboveground tombs, social history and the city's burial traditions. Check available dates with the Preservation Resource Center.",
+      "url": "https://prcno.org/cemetery-tour/lafayette-cemetery-no-1/"
+    },
+    {
+      "provider": "A Street Tour Named Desire",
+      "name": "Creole History & Culture Bike Tour",
+      "description": "Cycle through Marigny, Bywater and historic Creole neighborhoods while learning about local music, architecture and traditions. Check the cycling and age requirements.",
+      "url": "https://www.astreettournameddesire.com/neworleansbestculturalbiketour"
+    },
+    {
+      "provider": "Wagner's Honey Island Swamp Tours",
+      "name": "Honey Island Swamp Tour",
+      "description": "Narrated nature boat trip near Slidell through the cypress wetlands. Self-drive and New Orleans hotel-pickup options are listed; reserve transport in advance.",
+      "url": "https://www.honeyislandswamp.com/swamptour"
+    },
+    {
+      "provider": "Whitney Plantation",
+      "name": "Whitney Plantation Museum Tour",
+      "description": "A River Road museum centered on the lives and experiences of enslaved people in Louisiana. Guided and audio-tour options; plan round-trip transportation from New Orleans.",
+      "url": "https://whitneyplantation.org/plan-your-visit/"
+    }
   ]
 }
