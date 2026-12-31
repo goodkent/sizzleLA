@@ -232,5 +232,91 @@
       "description": "A River Road museum centered on the lives and experiences of enslaved people in Louisiana. Guided and audio-tour options; plan round-trip transportation from New Orleans.",
       "url": "https://whitneyplantation.org/plan-your-visit/"
     }
+  ],
+  "IS": [
+    {
+      "provider": "Wake Up Reykjavík",
+      "name": "Reykjavík Food Walk",
+      "description": "Reykjavík: guided downtown tasting walk starting at Harpa. Ask about pescatarian or vegetarian accommodations before booking.",
+      "url": "https://www.thereykjavikfoodwalk.com/"
+    },
+    {
+      "provider": "DIVE.IS",
+      "name": "Silfra Snorkeling Day Tour",
+      "description": "Golden Circle: guided drysuit snorkeling in the clear fissure at Þingvellir. Meet on site; swimming ability and operator health requirements apply.",
+      "url": "https://www.dive.is/diving-snorkeling-tours/snorkeling-day-tours/silfra-snorkeling-day-tour"
+    },
+    {
+      "provider": "Mountaineers of Iceland",
+      "name": "Langjökull Snowmobile Tour from Gullfoss",
+      "description": "Golden Circle: leave the rental car at Gullfoss and join the operator's glacier transport and snowmobile excursion.",
+      "url": "https://mountaineers.is/tours/meet-us-at-gullfoss/"
+    },
+    {
+      "provider": "Eldhestar",
+      "name": "Horses and Hot Springs",
+      "description": "Hveragerði: guided Icelandic horse ride through volcanic hills and geothermal landscapes. Check riding and equipment requirements; bathing is not included.",
+      "url": "https://eldhestar.is/tours/3c-horses-and-hot-springs"
+    },
+    {
+      "provider": "Arctic Adventures",
+      "name": "Katla Ice Cave Tour from Vík",
+      "description": "South Coast: meet in Vík for a guided super-jeep and ice-cave experience. Cave access depends on weather and ice conditions.",
+      "url": "https://adventures.is/iceland/day-tours/ice-caves/katla-ice-cave-tour-under-the-volcano/"
+    },
+    {
+      "provider": "Icelandic Mountain Guides",
+      "name": "Blue Ice Glacier Walk",
+      "description": "Skaftafell: guided glacier hike with specialist equipment and a local guide. Meet at the operator's designated base; check fitness and age restrictions.",
+      "url": "https://www.mountainguides.is/tour/blue-ice-glacier-walk"
+    },
+    {
+      "provider": "Glacier Lagoon",
+      "name": "Jökulsárlón Zodiac Boat Tour",
+      "description": "Southeast: sail among icebergs aboard a Zodiac during the operating season. Reserve ahead and check current age, height and weather restrictions.",
+      "url": "https://icelagoon.is/tours/zodiac-boat-tour/"
+    },
+    {
+      "provider": "Go East",
+      "name": "Private East Iceland Day Tours",
+      "description": "Egilsstaðir: locally guided excursions to Stuðlagil Canyon, the Eastfjords, Hengifoss or the puffin colony. Choose a route with the operator.",
+      "url": "https://goeast.is/"
+    },
+    {
+      "provider": "Puffin Adventures",
+      "name": "Eastfjords Wildlife RIB Safari",
+      "description": "Borgarfjörður Eystri: a boat excursion along the coast for seabirds, cliffs and wildlife. Sea conditions and wildlife sightings vary.",
+      "url": "https://www.puffin.is/tour/puffin-quest"
+    },
+    {
+      "provider": "Gentle Giants",
+      "name": "Húsavík Whale Watching",
+      "description": "Húsavík: guided whale watching from the harbor on Skjálfandi Bay, available seasonally. Reserve ahead; wildlife sightings are not guaranteed.",
+      "url": "https://www.gentlegiants.is/tours-and-bookings/gg1-whale-watching"
+    },
+    {
+      "provider": "North Sailing",
+      "name": "Húsavík Whale Watching Tours",
+      "description": "Húsavík: traditional or electric-powered whale-watching options; choose the sailing and check seasonal dates.",
+      "url": "https://www.northsailing.is/whale-watching-tours/"
+    },
+    {
+      "provider": "Elding",
+      "name": "Akureyri Whale Watching",
+      "description": "Akureyri: guided boat trips on Eyjafjörður, with classic and express departures depending on the season.",
+      "url": "https://elding.is/akureyri-schedule-prices"
+    },
+    {
+      "provider": "Borea Adventures",
+      "name": "Calm Water Kayaking",
+      "description": "Ísafjörður, Westfjords detour: guided half-day kayaking with mountain and fjord scenery suitable for newcomers; confirm conditions and requirements.",
+      "url": "https://boreaadventures.com/tours/calm-water-kayaking/"
+    },
+    {
+      "provider": "Summit Adventure Guides",
+      "name": "Vatnshellir Lava Cave Tour",
+      "description": "Snæfellsnes: guided descent into a lava tube within the national park, departing from the cave site. Includes stairs and uneven footing.",
+      "url": "https://www.summitguides.is/vatnshellir-cave-tour"
+    }
   ]
 }
