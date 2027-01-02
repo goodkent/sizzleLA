@@ -5,7 +5,7 @@
     "cuisine": "Italian / Contemporary Mediterranean",
     "lat": 20.604688,
     "lng": -105.233937,
-    "description": "A chef-led trattoria centered on handmade pasta, wood-fired pizza and carefully sourced ingredients.",
+    "description": "A chef-led trattoria centered on handmade pasta, wood-fired pizza and carefully sourced ingredients. <small style=\"display:block;margin-top:.5em;line-height:1.35;color:inherit;opacity:.82\">Illustrative image — Wood-fired Margherita pizza; not a photograph of this venue. <a href=\"https://commons.wikimedia.org/wiki/File:Wood-fired_Margherita_pizza_served_on_wooden_board.jpg\" target=\"_blank\" rel=\"noopener noreferrer\" title=\"Wood-fired Margherita pizza served on wooden board.jpg\">Photo: Gkm563</a> · <a href=\"https://creativecommons.org/publicdomain/zero/1.0/\" target=\"_blank\" rel=\"noopener noreferrer\">CC0 1.0</a></small>",
     "address": "Insurgentes 193, Puerto Vallarta, Jalisco, Mexico",
     "neighborhood": "Zona Romántica",
     "phone": null,
@@ -36,7 +36,15 @@
     "openingStatus": "reported-new",
     "openingYear": 2026,
     "status": "listed",
-    "openingReportedDate": "2026-06-09"
+    "openingReportedDate": "2026-06-09",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Wood-fired_Margherita_pizza_served_on_wooden_board.jpg/960px-Wood-fired_Margherita_pizza_served_on_wooden_board.jpg",
+    "imageTitle": "Wood-fired Margherita pizza served on wooden board.jpg",
+    "imageCredit": "Gkm563",
+    "imageLicense": "CC0 1.0",
+    "imageLicenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Wood-fired_Margherita_pizza_served_on_wooden_board.jpg",
+    "imageScope": "illustrative",
+    "imageCaption": "Illustrative image — Wood-fired Margherita pizza; not a photograph of this venue."
   },
   {
     "name": "Palomo Playero",
@@ -74,7 +82,8 @@
     "openingStatus": "reported-new",
     "openingYear": 2026,
     "status": "listed",
-    "openingReportedDate": "2026-06-09"
+    "openingReportedDate": "2026-06-09",
+    "image": ""
   },
   {
     "name": "Chon Pescados a la Leña",
@@ -111,7 +120,8 @@
     "openingStatus": "reported-new",
     "openingYear": 2026,
     "status": "listed",
-    "openingReportedDate": "2026-06-09"
+    "openingReportedDate": "2026-06-09",
+    "image": ""
   },
   {
     "name": "Tacos & Camaradas",
@@ -119,7 +129,7 @@
     "cuisine": "Mexican / Tacos",
     "lat": 20.637813,
     "lng": -105.228813,
-    "description": "Family-run taquería with freshly made corn tortillas, carnitas, crisp chicharrón and distinctive al pastor.",
+    "description": "Family-run taquería with freshly made corn tortillas, carnitas, crisp chicharrón and distinctive al pastor. <small style=\"display:block;margin-top:.5em;line-height:1.35;color:inherit;opacity:.82\">Illustrative image — Tacos al pastor photographed at an unspecified Puerto Vallarta restaurant; not a photograph of this venue. <a href=\"https://commons.wikimedia.org/wiki/File:Tacosalpastor.JPG\" target=\"_blank\" rel=\"noopener noreferrer\" title=\"Tacosalpastor.JPG\">Photo: Invisible hurricane</a> · <a href=\"https://creativecommons.org/publicdomain/mark/1.0/\" target=\"_blank\" rel=\"noopener noreferrer\">Public domain</a></small>",
     "address": "Yugoslavia 292-B, Puerto Vallarta, Jalisco, Mexico",
     "neighborhood": "Versalles",
     "phone": "+52 322 140 0003",
@@ -149,7 +159,15 @@
     "openingStatus": "reported-new",
     "openingYear": 2026,
     "status": "listed",
-    "openingReportedDate": "2026-06-09"
+    "openingReportedDate": "2026-06-09",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/0/04/Tacosalpastor.JPG",
+    "imageTitle": "Tacosalpastor.JPG",
+    "imageCredit": "Invisible hurricane",
+    "imageLicense": "Public domain",
+    "imageLicenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Tacosalpastor.JPG",
+    "imageScope": "illustrative",
+    "imageCaption": "Illustrative image — Tacos al pastor photographed at an unspecified Puerto Vallarta restaurant; not a photograph of this venue."
   },
   {
     "name": "Nada Sagrada Bar y NY Pizza",
@@ -187,7 +205,8 @@
     "openingStatus": "reported-new",
     "openingYear": 2026,
     "status": "listed",
-    "openingReportedDate": "2026-09-30"
+    "openingReportedDate": "2026-09-30",
+    "image": ""
   },
   {
     "name": "Purpose Indian Kitchen",
@@ -225,7 +244,8 @@
     "openingStatus": "new-location",
     "openingYear": 2026,
     "openingDate": "2026-10-23",
-    "status": "listed"
+    "status": "listed",
+    "image": ""
   },
   {
     "name": "Whiskey Kitchen",
@@ -263,7 +283,8 @@
     "openingStatus": "relocated",
     "openingYear": 2026,
     "status": "listed",
-    "openingReportedDate": "2026-05-29"
+    "openingReportedDate": "2026-05-29",
+    "image": ""
   },
   {
     "name": "Eggs Boyfriend",
@@ -301,7 +322,8 @@
     "openingYear": 2026,
     "openingDate": "2026-03-30",
     "status": "temporarily_closed",
-    "statusCheckedDate": "2026-12-29"
+    "statusCheckedDate": "2026-12-29",
+    "image": ""
   },
   {
     "name": "YEO Sushi & Bar – Fluvial",
@@ -337,7 +359,8 @@
     "events": [],
     "plusCode": "75GPJQVC+34",
     "openingStatus": "featured-2026-date-unverified",
-    "status": "listed"
+    "status": "listed",
+    "image": ""
   },
   {
     "name": "Fuego Nómada",
@@ -372,7 +395,8 @@
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=Fuego%20N%C3%B3mada%2C%20Constituci%C3%B3n%20285-B%2C%20Puerto%20Vallarta%2C%20Jalisco%2C%20Mexico",
     "events": [],
     "openingStatus": "featured-2026-date-unverified",
-    "status": "listed"
+    "status": "listed",
+    "image": ""
   },
   {
     "name": "Casa Liang",
@@ -408,7 +432,8 @@
     "events": [],
     "plusCode": "75GPJQQF+3M",
     "openingStatus": "featured-2026-date-unverified",
-    "status": "listed"
+    "status": "listed",
+    "image": ""
   },
   {
     "name": "Tintoque",
@@ -416,7 +441,7 @@
     "cuisine": "Contemporary Mexican",
     "lat": 20.605562,
     "lng": -105.232313,
-    "description": "Joel Ornelas explores the Pacific coast through a seasonal tasting menu and meticulous regional ingredients.",
+    "description": "Joel Ornelas explores the Pacific coast through a seasonal tasting menu and meticulous regional ingredients. <small style=\"display:block;margin-top:.5em;line-height:1.35;color:inherit;opacity:.82\">Venue photo — Tintoque. <a href=\"https://commons.wikimedia.org/wiki/File:Puerto_Vallarta%2C_Mexico_%28February_2024%29_-_288.jpg\" target=\"_blank\" rel=\"noopener noreferrer\" title=\"Puerto Vallarta, Mexico (February 2024) - 288.jpg\">Photo: Another Believer</a> · <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\" target=\"_blank\" rel=\"noopener noreferrer\">CC BY-SA 4.0</a></small>",
     "address": "Aquiles Serdán 445, Puerto Vallarta, Jalisco, Mexico",
     "neighborhood": "Zona Romántica",
     "phone": "+52 322 221 1460",
@@ -447,7 +472,15 @@
     "events": [],
     "plusCode": "75GPJQ49+63",
     "curatedRank": 1,
-    "status": "listed"
+    "status": "listed",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Puerto_Vallarta%2C_Mexico_%28February_2024%29_-_288.jpg/960px-Puerto_Vallarta%2C_Mexico_%28February_2024%29_-_288.jpg",
+    "imageTitle": "Puerto Vallarta, Mexico (February 2024) - 288.jpg",
+    "imageCredit": "Another Believer",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Puerto_Vallarta%2C_Mexico_%28February_2024%29_-_288.jpg",
+    "imageScope": "venue",
+    "imageCaption": "Venue photo — Tintoque."
   },
   {
     "name": "Café des Artistes",
@@ -455,7 +488,7 @@
     "cuisine": "French / Mexican",
     "lat": 20.6116405,
     "lng": -105.2322391,
-    "description": "A Vallarta institution for refined French-Mexican dining in an elaborate garden setting.",
+    "description": "A Vallarta institution for refined French-Mexican dining in an elaborate garden setting. <small style=\"display:block;margin-top:.5em;line-height:1.35;color:inherit;opacity:.82\">Venue photo — Café des Artistes. <a href=\"https://commons.wikimedia.org/wiki/File:Puerto_Vallarta%2C_March_2023_-_034.jpg\" target=\"_blank\" rel=\"noopener noreferrer\" title=\"Puerto Vallarta, March 2023 - 034.jpg\">Photo: Another Believer</a> · <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\" target=\"_blank\" rel=\"noopener noreferrer\">CC BY-SA 4.0</a></small>",
     "address": "Guadalupe Sánchez 740, Puerto Vallarta, Jalisco, Mexico",
     "neighborhood": "El Centro",
     "phone": "+52 322 226 7200",
@@ -482,7 +515,15 @@
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9%20des%20Artistes%2C%20Guadalupe%20S%C3%A1nchez%20740%2C%20Puerto%20Vallarta%2C%20Jalisco%2C%20Mexico",
     "events": [],
     "curatedRank": 2,
-    "status": "listed"
+    "status": "listed",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Puerto_Vallarta%2C_March_2023_-_034.jpg/500px-Puerto_Vallarta%2C_March_2023_-_034.jpg",
+    "imageTitle": "Puerto Vallarta, March 2023 - 034.jpg",
+    "imageCredit": "Another Believer",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Puerto_Vallarta%2C_March_2023_-_034.jpg",
+    "imageScope": "venue",
+    "imageCaption": "Venue photo — Café des Artistes."
   },
   {
     "name": "ICÚ",
@@ -490,7 +531,7 @@
     "cuisine": "Contemporary Mexican",
     "lat": 20.6027409,
     "lng": -105.2366316,
-    "description": "Mauricio Leal's seasonal cooking emphasizes Mexican produce, corn and a Mexican-focused wine program.",
+    "description": "Mauricio Leal's seasonal cooking emphasizes Mexican produce, corn and a Mexican-focused wine program. <small style=\"display:block;margin-top:.5em;line-height:1.35;color:inherit;opacity:.82\">Venue photo — ICÚ. <a href=\"https://commons.wikimedia.org/wiki/File:Puerto_Vallarta_-_Jalisco_-_Mexico_-_March_2023_-_064.jpg\" target=\"_blank\" rel=\"noopener noreferrer\" title=\"Puerto Vallarta - Jalisco - Mexico - March 2023 - 064.jpg\">Photo: Another Believer</a> · <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\" target=\"_blank\" rel=\"noopener noreferrer\">CC BY-SA 4.0</a></small>",
     "address": "Venustiano Carranza 210, Puerto Vallarta, Jalisco, Mexico",
     "neighborhood": "Zona Romántica",
     "phone": "+52 322 352 3248",
@@ -518,7 +559,15 @@
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=IC%C3%9A%2C%20Venustiano%20Carranza%20210%2C%20Puerto%20Vallarta%2C%20Jalisco%2C%20Mexico",
     "events": [],
     "curatedRank": 3,
-    "status": "listed"
+    "status": "listed",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Puerto_Vallarta_-_Jalisco_-_Mexico_-_March_2023_-_064.jpg/960px-Puerto_Vallarta_-_Jalisco_-_Mexico_-_March_2023_-_064.jpg",
+    "imageTitle": "Puerto Vallarta - Jalisco - Mexico - March 2023 - 064.jpg",
+    "imageCredit": "Another Believer",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Puerto_Vallarta_-_Jalisco_-_Mexico_-_March_2023_-_064.jpg",
+    "imageScope": "venue",
+    "imageCaption": "Venue photo — ICÚ."
   },
   {
     "name": "La Palapa",
@@ -526,7 +575,7 @@
     "cuisine": "Coastal Mexican / Seafood",
     "lat": 20.599437,
     "lng": -105.238687,
-    "description": "Long-established beachfront restaurant for breakfast, coastal cooking and sunset dining beside Los Muertos Beach.",
+    "description": "Long-established beachfront restaurant for breakfast, coastal cooking and sunset dining beside Los Muertos Beach. <small style=\"display:block;margin-top:.5em;line-height:1.35;color:inherit;opacity:.82\">Venue photo — La Palapa. <a href=\"https://commons.wikimedia.org/wiki/File:Puerto_Vallarta%2C_Jalisco%2C_2025_-_156.jpg\" target=\"_blank\" rel=\"noopener noreferrer\" title=\"Puerto Vallarta, Jalisco, 2025 - 156.jpg\">Photo: Another Believer</a> · <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\" target=\"_blank\" rel=\"noopener noreferrer\">CC BY-SA 4.0</a></small>",
     "address": "Púlpito 105-3, Puerto Vallarta, Jalisco, Mexico",
     "neighborhood": "Zona Romántica",
     "phone": "+52 322 222 5225",
@@ -556,7 +605,15 @@
     "events": [],
     "plusCode": "75GPHQX6+QG",
     "curatedRank": 4,
-    "status": "listed"
+    "status": "listed",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Puerto_Vallarta%2C_Jalisco%2C_2025_-_156.jpg/960px-Puerto_Vallarta%2C_Jalisco%2C_2025_-_156.jpg",
+    "imageTitle": "Puerto Vallarta, Jalisco, 2025 - 156.jpg",
+    "imageCredit": "Another Believer",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Puerto_Vallarta%2C_Jalisco%2C_2025_-_156.jpg",
+    "imageScope": "venue",
+    "imageCaption": "Venue photo — La Palapa."
   },
   {
     "name": "La Cappella",
@@ -593,7 +650,8 @@
     "events": [],
     "plusCode": "75GPJQ58+4C",
     "curatedRank": 5,
-    "status": "listed"
+    "status": "listed",
+    "image": ""
   },
   {
     "name": "Marisma Fish Tacos",
@@ -601,7 +659,7 @@
     "cuisine": "Mexican / Seafood tacos",
     "lat": 20.603813,
     "lng": -105.230688,
-    "description": "Tiny street-side taco spot renowned for freshly fried seafood, tortillas and a variety of salsas.",
+    "description": "Tiny street-side taco spot renowned for freshly fried seafood, tortillas and a variety of salsas. <small style=\"display:block;margin-top:.5em;line-height:1.35;color:inherit;opacity:.82\">Illustrative image — Baja-style fried fish tacos; not a photograph of this venue. <a href=\"https://commons.wikimedia.org/wiki/File:Tacos_de_pescado_estilo_Ensenada_o_Baja_Fish_Taco..jpg\" target=\"_blank\" rel=\"noopener noreferrer\" title=\"Tacos de pescado estilo Ensenada o Baja Fish Taco..jpg\">Photo: Jmao13</a> · <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\" target=\"_blank\" rel=\"noopener noreferrer\">CC BY-SA 3.0</a></small>",
     "address": "Naranjo 320, Puerto Vallarta, Jalisco, Mexico",
     "neighborhood": "Zona Romántica",
     "phone": "+52 322 222 1395",
@@ -632,7 +690,15 @@
     "events": [],
     "plusCode": "75GPJQ39+GP",
     "curatedRank": 6,
-    "status": "listed"
+    "status": "listed",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Tacos_de_pescado_estilo_Ensenada_o_Baja_Fish_Taco..jpg",
+    "imageTitle": "Tacos de pescado estilo Ensenada o Baja Fish Taco..jpg",
+    "imageCredit": "Jmao13",
+    "imageLicense": "CC BY-SA 3.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Tacos_de_pescado_estilo_Ensenada_o_Baja_Fish_Taco..jpg",
+    "imageScope": "illustrative",
+    "imageCaption": "Illustrative image — Baja-style fried fish tacos; not a photograph of this venue."
   },
   {
     "name": "Trio Restaurant",
@@ -667,7 +733,8 @@
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=Trio%20Restaurant%2C%20Guerrero%20264%2C%20Puerto%20Vallarta%2C%20Jalisco%2C%20Mexico",
     "events": [],
     "curatedRank": 7,
-    "status": "listed"
+    "status": "listed",
+    "image": ""
   },
   {
     "name": "NUMŌH",
@@ -704,7 +771,8 @@
     "events": [],
     "plusCode": "75GPJQPC+HM",
     "curatedRank": 8,
-    "status": "listed"
+    "status": "listed",
+    "image": ""
   },
   {
     "name": "Chá Cocina Libre",
@@ -741,7 +809,8 @@
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=Ch%C3%A1%20Cocina%20Libre%2C%20Hamburgo%20148-A%2C%20Puerto%20Vallarta%2C%20Jalisco%2C%20Mexico",
     "events": [],
     "curatedRank": 9,
-    "status": "listed"
+    "status": "listed",
+    "image": ""
   },
   {
     "name": "Lamara",
@@ -749,7 +818,7 @@
     "cuisine": "Seafood / Ceviche",
     "lat": 20.6335591,
     "lng": -105.2285908,
-    "description": "Casual destination for brightly flavored ceviches, seafood tostadas and agua fresca.",
+    "description": "Casual destination for brightly flavored ceviches, seafood tostadas and agua fresca. <small style=\"display:block;margin-top:.5em;line-height:1.35;color:inherit;opacity:.82\">Illustrative image — Mexican ceviche; not a photograph of this venue. <a href=\"https://commons.wikimedia.org/wiki/File:Ceviche_mexicano.jpg\" target=\"_blank\" rel=\"noopener noreferrer\" title=\"Ceviche mexicano.jpg\">Photo: Pequeño mar</a> · <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\" target=\"_blank\" rel=\"noopener noreferrer\">CC BY-SA 4.0</a></small>",
     "address": "Hamburgo 108, Puerto Vallarta, Jalisco, Mexico",
     "neighborhood": "Versalles",
     "phone": "+52 322 225 3800",
@@ -776,7 +845,15 @@
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=Lamara%2C%20Hamburgo%20108%2C%20Puerto%20Vallarta%2C%20Jalisco%2C%20Mexico",
     "events": [],
     "curatedRank": 10,
-    "status": "listed"
+    "status": "listed",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Ceviche_mexicano.jpg",
+    "imageTitle": "Ceviche mexicano.jpg",
+    "imageCredit": "Pequeño mar",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Ceviche_mexicano.jpg",
+    "imageScope": "illustrative",
+    "imageCaption": "Illustrative image — Mexican ceviche; not a photograph of this venue."
   },
   {
     "name": "Abulón Antojería del Mar",
@@ -784,7 +861,7 @@
     "cuisine": "Mexican / Seafood",
     "lat": 20.6372189,
     "lng": -105.2264328,
-    "description": "Relaxed seafood patio specializing in tostadas, creative tacos and Pacific coastal flavors.",
+    "description": "Relaxed seafood patio specializing in tostadas, creative tacos and Pacific coastal flavors. <small style=\"display:block;margin-top:.5em;line-height:1.35;color:inherit;opacity:.82\">Illustrative image — Mexican shrimp ceviche tostada; not a photograph of this venue. <a href=\"https://commons.wikimedia.org/wiki/File:Tostada_de_ceviche_de_camar%C3%B3n.jpg\" target=\"_blank\" rel=\"noopener noreferrer\" title=\"Tostada de ceviche de camarón.jpg\">Photo: Kelpgreen.D</a> · <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\" target=\"_blank\" rel=\"noopener noreferrer\">CC BY-SA 4.0</a></small>",
     "address": "Hamburgo 137, Puerto Vallarta, Jalisco, Mexico",
     "neighborhood": "Versalles",
     "phone": "+52 322 293 3941",
@@ -812,7 +889,15 @@
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=Abul%C3%B3n%20Antojer%C3%ADa%20del%20Mar%2C%20Hamburgo%20137%2C%20Puerto%20Vallarta%2C%20Jalisco%2C%20Mexico",
     "events": [],
     "curatedRank": 11,
-    "status": "listed"
+    "status": "listed",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Tostada_de_ceviche_de_camar%C3%B3n.jpg/960px-Tostada_de_ceviche_de_camar%C3%B3n.jpg",
+    "imageTitle": "Tostada de ceviche de camarón.jpg",
+    "imageCredit": "Kelpgreen.D",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Tostada_de_ceviche_de_camar%C3%B3n.jpg",
+    "imageScope": "illustrative",
+    "imageCaption": "Illustrative image — Mexican shrimp ceviche tostada; not a photograph of this venue."
   },
   {
     "name": "El Puerco de Oro",
@@ -849,7 +934,8 @@
     "events": [],
     "plusCode": "75GPJQJF+Q2",
     "curatedRank": 12,
-    "status": "listed"
+    "status": "listed",
+    "image": ""
   },
   {
     "name": "La Fina Cocina de Barrio",
@@ -883,7 +969,8 @@
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=La%20Fina%20Cocina%20de%20Barrio%2C%20Atm%C3%B3sfera%20151%2C%20Puerto%20Vallarta%2C%20Jalisco%2C%20Mexico",
     "events": [],
     "curatedRank": 13,
-    "status": "listed"
+    "status": "listed",
+    "image": ""
   },
   {
     "name": "El Hidalguense",
@@ -919,7 +1006,8 @@
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=El%20Hidalguense%2C%20Panam%C3%A1%20177-A%2C%20Puerto%20Vallarta%2C%20Jalisco%2C%20Mexico",
     "events": [],
     "curatedRank": 14,
-    "status": "listed"
+    "status": "listed",
+    "image": ""
   },
   {
     "name": "La Leche",
@@ -954,7 +1042,8 @@
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=La%20Leche%2C%20Blvd.%20Francisco%20Medina%20Ascencio%20Km%202.5%2C%20Puerto%20Vallarta%2C%20Jalisco%2C%20Mexico",
     "events": [],
     "curatedRank": 15,
-    "status": "listed"
+    "status": "listed",
+    "image": ""
   },
   {
     "name": "El Barracuda – Camarones",
@@ -989,7 +1078,8 @@
     "events": [],
     "plusCode": "75GPJQ99+W5",
     "curatedRank": 16,
-    "status": "listed"
+    "status": "listed",
+    "image": ""
   },
   {
     "name": "The Iguana Restaurant & Tequila Bar",
@@ -1024,7 +1114,8 @@
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=The%20Iguana%20Restaurant%20%26%20Tequila%20Bar%2C%20Zaragoza%20445%2C%20Puerto%20Vallarta%2C%20Jalisco%2C%20Mexico",
     "events": [],
     "curatedRank": 17,
-    "status": "listed"
+    "status": "listed",
+    "image": ""
   },
   {
     "name": "Makal",
@@ -1032,7 +1123,7 @@
     "cuisine": "Contemporary Mexican",
     "lat": 20.6038297,
     "lng": -105.2347975,
-    "description": "Contemporary Mexican kitchen where regional flavors and modern presentation meet an inventive beverage program.",
+    "description": "Contemporary Mexican kitchen where regional flavors and modern presentation meet an inventive beverage program. <small style=\"display:block;margin-top:.5em;line-height:1.35;color:inherit;opacity:.82\">Venue photo — Makal. <a href=\"https://commons.wikimedia.org/wiki/File:Puerto_Vallarta_-_March_2023_-_127.jpg\" target=\"_blank\" rel=\"noopener noreferrer\" title=\"Puerto Vallarta - March 2023 - 127.jpg\">Photo: Another Believer</a> · <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\" target=\"_blank\" rel=\"noopener noreferrer\">CC BY-SA 4.0</a></small>",
     "address": "Lázaro Cárdenas 311, Puerto Vallarta, Jalisco, Mexico",
     "neighborhood": "Zona Romántica",
     "phone": "+52 322 354 9878",
@@ -1058,7 +1149,15 @@
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=Makal%2C%20L%C3%A1zaro%20C%C3%A1rdenas%20311%2C%20Puerto%20Vallarta%2C%20Jalisco%2C%20Mexico",
     "events": [],
     "curatedRank": 18,
-    "status": "listed"
+    "status": "listed",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Puerto_Vallarta_-_March_2023_-_127.jpg/500px-Puerto_Vallarta_-_March_2023_-_127.jpg",
+    "imageTitle": "Puerto Vallarta - March 2023 - 127.jpg",
+    "imageCredit": "Another Believer",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Puerto_Vallarta_-_March_2023_-_127.jpg",
+    "imageScope": "venue",
+    "imageCaption": "Venue photo — Makal."
   },
   {
     "name": "Joe Jack's Fish Shack",
@@ -1066,7 +1165,7 @@
     "cuisine": "Seafood / International",
     "lat": 20.6021425,
     "lng": -105.2365573,
-    "description": "Long-running seafood restaurant with a lively rooftop, grilled fish and comforting classics.",
+    "description": "Long-running seafood restaurant with a lively rooftop, grilled fish and comforting classics. <small style=\"display:block;margin-top:.5em;line-height:1.35;color:inherit;opacity:.82\">Venue photo — Joe Jack&#x27;s Fish Shack. <a href=\"https://commons.wikimedia.org/wiki/File:P._Vallarta%2C_Jalisco%2C_MEX%2C_2021_-_27.jpg\" target=\"_blank\" rel=\"noopener noreferrer\" title=\"P. Vallarta, Jalisco, MEX, 2021 - 27.jpg\">Photo: Another Believer</a> · <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\" target=\"_blank\" rel=\"noopener noreferrer\">CC BY-SA 4.0</a></small>",
     "address": "Basilio Badillo 212, Puerto Vallarta, Jalisco, Mexico",
     "neighborhood": "Zona Romántica",
     "phone": "+52 322 222 2099",
@@ -1093,7 +1192,15 @@
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=Joe%20Jack%27s%20Fish%20Shack%2C%20Basilio%20Badillo%20212%2C%20Puerto%20Vallarta%2C%20Jalisco%2C%20Mexico",
     "events": [],
     "curatedRank": 19,
-    "status": "listed"
+    "status": "listed",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/P._Vallarta%2C_Jalisco%2C_MEX%2C_2021_-_27.jpg/960px-P._Vallarta%2C_Jalisco%2C_MEX%2C_2021_-_27.jpg",
+    "imageTitle": "P. Vallarta, Jalisco, MEX, 2021 - 27.jpg",
+    "imageCredit": "Another Believer",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:P._Vallarta%2C_Jalisco%2C_MEX%2C_2021_-_27.jpg",
+    "imageScope": "venue",
+    "imageCaption": "Venue photo — Joe Jack's Fish Shack."
   },
   {
     "name": "Itamar Cocina de Puerto",
@@ -1127,7 +1234,8 @@
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=Itamar%20Cocina%20de%20Puerto%2C%20L%C3%A1zaro%20C%C3%A1rdenas%20542%2C%20Puerto%20Vallarta%2C%20Jalisco%2C%20Mexico",
     "events": [],
     "curatedRank": 20,
-    "status": "listed"
+    "status": "listed",
+    "image": ""
   },
   {
     "name": "Blind Tiger",
@@ -1163,7 +1271,8 @@
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=Blind%20Tiger%2C%20Allende%20103-B%2C%20Puerto%20Vallarta%2C%20Jalisco%2C%20Mexico",
     "events": [],
     "curatedRank": 1,
-    "status": "listed"
+    "status": "listed",
+    "image": ""
   },
   {
     "name": "El Colibrí",
@@ -1201,7 +1310,8 @@
     "events": [],
     "plusCode": "75GPJQ68+98",
     "curatedRank": 2,
-    "status": "listed"
+    "status": "listed",
+    "image": ""
   },
   {
     "name": "Elixir Mixology Bar",
@@ -1238,7 +1348,8 @@
     "events": [],
     "plusCode": "75GPJQ39+63",
     "curatedRank": 3,
-    "status": "listed"
+    "status": "listed",
+    "image": ""
   },
   {
     "name": "Chiro Taberna de la Costa",
@@ -1273,7 +1384,8 @@
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=Chiro%20Taberna%20de%20la%20Costa%2C%20Espa%C3%B1a%20310%2C%20Puerto%20Vallarta%2C%20Jalisco%2C%20Mexico",
     "events": [],
     "curatedRank": 4,
-    "status": "listed"
+    "status": "listed",
+    "image": ""
   },
   {
     "name": "El Tasting Room",
@@ -1309,7 +1421,8 @@
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=El%20Tasting%20Room%2C%20Panam%C3%A1%20134%2C%20Puerto%20Vallarta%2C%20Jalisco%2C%20Mexico",
     "events": [],
     "curatedRank": 5,
-    "status": "listed"
+    "status": "listed",
+    "image": ""
   },
   {
     "name": "Savia Agave Niche",
@@ -1344,7 +1457,8 @@
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=Savia%20Agave%20Niche%2C%20Basilio%20Badillo%20420-A%2C%20Puerto%20Vallarta%2C%20Jalisco%2C%20Mexico",
     "events": [],
     "curatedRank": 6,
-    "status": "listed"
+    "status": "listed",
+    "image": ""
   },
   {
     "name": "Coco Machete",
@@ -1352,20 +1466,23 @@
     "cuisine": "Cocktail bar",
     "lat": 20.6373495,
     "lng": -105.2281524,
-    "description": "Versalles hangout with a sophisticated agave program and inventive beverages.",
+    "description": "Versalles hangout with a sophisticated agave program and inventive beverages. Its open-air setting is also listed as a beer garden; the primary focus remains cocktails.",
     "address": "Yugoslavia 204-B, Puerto Vallarta, Jalisco, Mexico",
     "neighborhood": "Versalles",
     "phone": "+52 322 319 5998",
     "link": "https://cocomachete.mx/",
     "sourceUrl": "https://www.mezcalistas.com/mezcal-map-where-to-drink-in-the-u-s/where-to-drink-mezcal-in-mexico/puerto-vallarta-mezcal-bars/",
     "sourceGuides": [
-      "https://www.mezcalistas.com/mezcal-map-where-to-drink-in-the-u-s/where-to-drink-mezcal-in-mexico/puerto-vallarta-mezcal-bars/"
+      "https://www.mezcalistas.com/mezcal-map-where-to-drink-in-the-u-s/where-to-drink-mezcal-in-mexico/puerto-vallarta-mezcal-bars/",
+      "https://www.top-rated.online/cities/Puerto%2BVallarta/place/p/10198228/Coco%2BMachete"
     ],
     "guideTags": [
       "cocktails",
       "agave",
       "neighborhood",
-      "top-20-bars"
+      "top-20-bars",
+      "beer-garden",
+      "beer-wine-guide"
     ],
     "sourceDate": "2026-12-29",
     "coordinateSource": "Google Maps place pin",
@@ -1379,7 +1496,8 @@
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=Coco%20Machete%2C%20Yugoslavia%20204-B%2C%20Puerto%20Vallarta%2C%20Jalisco%2C%20Mexico",
     "events": [],
     "curatedRank": 7,
-    "status": "listed"
+    "status": "listed",
+    "image": ""
   },
   {
     "name": "El Solar",
@@ -1416,7 +1534,8 @@
     "events": [],
     "plusCode": "75GPJQ99+V5",
     "curatedRank": 8,
-    "status": "listed"
+    "status": "listed",
+    "image": ""
   },
   {
     "name": "Bar La Playa",
@@ -1450,7 +1569,8 @@
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=Bar%20La%20Playa%2C%20L%C3%A1zaro%20C%C3%A1rdenas%20179%2C%20Puerto%20Vallarta%2C%20Jalisco%2C%20Mexico",
     "events": [],
     "curatedRank": 9,
-    "status": "listed"
+    "status": "listed",
+    "image": ""
   },
   {
     "name": "Los Muertos Brewing",
@@ -1458,19 +1578,23 @@
     "cuisine": "Craft brewery / Brewpub",
     "lat": 20.6036364,
     "lng": -105.2348625,
-    "description": "Independent brewpub pouring house-made beer with pub food and a relaxed neighborhood atmosphere.",
+    "description": "Independent brewpub pouring house-made beer with pub food and a relaxed neighborhood atmosphere. <small style=\"display:block;margin-top:.5em;line-height:1.35;color:inherit;opacity:.82\">Venue photo — Los Muertos Brewing. <a href=\"https://commons.wikimedia.org/wiki/File:Puerto_Vallarta_%28November_2022%29_-_264.jpg\" target=\"_blank\" rel=\"noopener noreferrer\" title=\"Puerto Vallarta (November 2022) - 264.jpg\">Photo: Another Believer</a> · <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\" target=\"_blank\" rel=\"noopener noreferrer\">CC BY-SA 4.0</a></small>",
     "address": "Lázaro Cárdenas 302, Puerto Vallarta, Jalisco, Mexico",
     "neighborhood": "Zona Romántica",
     "phone": "+52 322 222 0308",
     "link": "http://losmuertosbrewing.com/",
     "sourceUrl": "https://www.vallarta-adventures.com/en/blog/puerto-vallarta-nightlife-guide",
     "sourceGuides": [
-      "https://www.vallarta-adventures.com/en/blog/puerto-vallarta-nightlife-guide"
+      "https://www.vallarta-adventures.com/en/blog/puerto-vallarta-nightlife-guide",
+      "https://losmuertosbrewing.com/location/",
+      "https://www.arboursabroad.com/puerto-vallarta-breweries/"
     ],
     "guideTags": [
       "craft-beer",
       "brewery",
-      "top-20-bars"
+      "top-20-bars",
+      "brewpub",
+      "beer-wine-guide"
     ],
     "sourceDate": "2026-12-29",
     "coordinateSource": "Google Maps place pin",
@@ -1484,7 +1608,15 @@
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=Los%20Muertos%20Brewing%2C%20L%C3%A1zaro%20C%C3%A1rdenas%20302%2C%20Puerto%20Vallarta%2C%20Jalisco%2C%20Mexico",
     "events": [],
     "curatedRank": 10,
-    "status": "listed"
+    "status": "listed",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Puerto_Vallarta_%28November_2022%29_-_264.jpg/960px-Puerto_Vallarta_%28November_2022%29_-_264.jpg",
+    "imageTitle": "Puerto Vallarta (November 2022) - 264.jpg",
+    "imageCredit": "Another Believer",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Puerto_Vallarta_%28November_2022%29_-_264.jpg",
+    "imageScope": "venue",
+    "imageCaption": "Venue photo — Los Muertos Brewing."
   },
   {
     "name": "Garbo Piano Bar & Jazz",
@@ -1492,7 +1624,7 @@
     "cuisine": "Piano / Live music bar",
     "lat": 20.599437,
     "lng": -105.237562,
-    "description": "Low-lit piano and jazz lounge with classic cocktails and an intimate performance setting.",
+    "description": "Low-lit piano and jazz lounge with classic cocktails and an intimate performance setting. <small style=\"display:block;margin-top:.5em;line-height:1.35;color:inherit;opacity:.82\">Venue photo — Garbo Piano Bar &amp; Jazz. <a href=\"https://commons.wikimedia.org/wiki/File:Garbo_%28Puerto_Vallarta%29%2C_2021_2.jpg\" target=\"_blank\" rel=\"noopener noreferrer\" title=\"Garbo (Puerto Vallarta), 2021 2.jpg\">Photo: Another Believer</a> · <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\" target=\"_blank\" rel=\"noopener noreferrer\">CC BY-SA 4.0</a></small>",
     "address": "Púlpito 142, Puerto Vallarta, Jalisco, Mexico",
     "neighborhood": "Zona Romántica",
     "phone": "+52 322 223 5753",
@@ -1520,7 +1652,15 @@
     "events": [],
     "plusCode": "75GPHQX6+QX",
     "curatedRank": 11,
-    "status": "listed"
+    "status": "listed",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Garbo_%28Puerto_Vallarta%29%2C_2021_2.jpg/960px-Garbo_%28Puerto_Vallarta%29%2C_2021_2.jpg",
+    "imageTitle": "Garbo (Puerto Vallarta), 2021 2.jpg",
+    "imageCredit": "Another Believer",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Garbo_%28Puerto_Vallarta%29%2C_2021_2.jpg",
+    "imageScope": "venue",
+    "imageCaption": "Venue photo — Garbo Piano Bar & Jazz."
   },
   {
     "name": "El Soñador",
@@ -1555,7 +1695,8 @@
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=El%20So%C3%B1ador%2C%20Ignacio%20L.%20Vallarta%20229%2C%20Puerto%20Vallarta%2C%20Jalisco%2C%20Mexico",
     "events": [],
     "curatedRank": 12,
-    "status": "listed"
+    "status": "listed",
+    "image": ""
   },
   {
     "name": "La Bodeguita del Medio",
@@ -1590,7 +1731,8 @@
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=La%20Bodeguita%20del%20Medio%2C%20Paseo%20D%C3%ADaz%20Ordaz%20858%2C%20Puerto%20Vallarta%2C%20Jalisco%2C%20Mexico",
     "events": [],
     "curatedRank": 13,
-    "status": "listed"
+    "status": "listed",
+    "image": ""
   },
   {
     "name": "One Six One",
@@ -1629,7 +1771,8 @@
     "openingStatus": "reopened",
     "openingYear": 2026,
     "openingDate": "2026-11-13",
-    "status": "listed"
+    "status": "listed",
+    "image": ""
   },
   {
     "name": "La Noche",
@@ -1637,7 +1780,7 @@
     "cuisine": "LGBTQ+ nightlife bar",
     "lat": 20.6036384,
     "lng": -105.2358075,
-    "description": "Vibrant multi-level LGBTQ+ nightlife destination with drag entertainment and a lively rooftop.",
+    "description": "Vibrant multi-level LGBTQ+ nightlife destination with drag entertainment and a lively rooftop. <small style=\"display:block;margin-top:.5em;line-height:1.35;color:inherit;opacity:.82\">Venue photo — La Noche. <a href=\"https://commons.wikimedia.org/wiki/File:La_Noche%2C_Puerto_Vallarta%2C_2021.jpg\" target=\"_blank\" rel=\"noopener noreferrer\" title=\"La Noche, Puerto Vallarta, 2021.jpg\">Photo: Another Believer</a> · <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\" target=\"_blank\" rel=\"noopener noreferrer\">CC BY-SA 4.0</a></small>",
     "address": "Lázaro Cárdenas 263, Puerto Vallarta, Jalisco, Mexico",
     "neighborhood": "Zona Romántica",
     "phone": null,
@@ -1666,7 +1809,15 @@
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=La%20Noche%2C%20L%C3%A1zaro%20C%C3%A1rdenas%20263%2C%20Puerto%20Vallarta%2C%20Jalisco%2C%20Mexico",
     "events": [],
     "curatedRank": 15,
-    "status": "listed"
+    "status": "listed",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/La_Noche%2C_Puerto_Vallarta%2C_2021.jpg/960px-La_Noche%2C_Puerto_Vallarta%2C_2021.jpg",
+    "imageTitle": "La Noche, Puerto Vallarta, 2021.jpg",
+    "imageCredit": "Another Believer",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:La_Noche%2C_Puerto_Vallarta%2C_2021.jpg",
+    "imageScope": "venue",
+    "imageCaption": "Venue photo — La Noche."
   },
   {
     "name": "Mr. Flamingo",
@@ -1674,7 +1825,7 @@
     "cuisine": "Open-air nightlife bar",
     "lat": 20.603563,
     "lng": -105.235938,
-    "description": "Energetic open-air corner bar with pop music, dancing and a social crowd.",
+    "description": "Energetic open-air corner bar with pop music, dancing and a social crowd. <small style=\"display:block;margin-top:.5em;line-height:1.35;color:inherit;opacity:.82\">Venue photo — Mr. Flamingo. <a href=\"https://commons.wikimedia.org/wiki/File:Mr._Flamingo_interior%2C_2021.jpg\" target=\"_blank\" rel=\"noopener noreferrer\" title=\"Mr. Flamingo interior, 2021.jpg\">Photo: Another Believer</a> · <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\" target=\"_blank\" rel=\"noopener noreferrer\">CC BY-SA 4.0</a></small>",
     "address": "Lázaro Cárdenas 247, Puerto Vallarta, Jalisco, Mexico",
     "neighborhood": "Zona Romántica",
     "phone": "+52 322 223 4488",
@@ -1703,7 +1854,15 @@
     "events": [],
     "plusCode": "75GPJQ37+CJ",
     "curatedRank": 16,
-    "status": "listed"
+    "status": "listed",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Mr._Flamingo_interior%2C_2021.jpg/960px-Mr._Flamingo_interior%2C_2021.jpg",
+    "imageTitle": "Mr. Flamingo interior, 2021.jpg",
+    "imageCredit": "Another Believer",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Mr._Flamingo_interior%2C_2021.jpg",
+    "imageScope": "venue",
+    "imageCaption": "Venue photo — Mr. Flamingo."
   },
   {
     "name": "Opal Bar PV",
@@ -1742,7 +1901,8 @@
     "curatedRank": 17,
     "openingStatus": "reported-new",
     "openingYear": 2026,
-    "status": "listed"
+    "status": "listed",
+    "image": ""
   },
   {
     "name": "Cheeky Lounge",
@@ -1779,7 +1939,8 @@
     "curatedRank": 18,
     "openingStatus": "reported-new",
     "openingYear": 2026,
-    "status": "listed"
+    "status": "listed",
+    "image": ""
   },
   {
     "name": "Chictini by Pinnacle",
@@ -1815,7 +1976,8 @@
     "events": [],
     "plusCode": "75GPHQX7+X5",
     "curatedRank": 19,
-    "status": "listed"
+    "status": "listed",
+    "image": ""
   },
   {
     "name": "Malas Decisiones",
@@ -1852,7 +2014,8 @@
     "curatedRank": 20,
     "openingStatus": "reported-new",
     "openingYear": 2026,
-    "status": "listed"
+    "status": "listed",
+    "image": ""
   },
   {
     "name": "Casa Prime",
@@ -1885,7 +2048,8 @@
     "outsidePuertoVallarta": false,
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=Casa%20Prime%2C%20Paseo%20de%20la%20Marina%20121%2C%20Puerto%20Vallarta%2C%20Jalisco%2C%20Mexico",
     "events": [],
-    "status": "listed"
+    "status": "listed",
+    "image": ""
   },
   {
     "name": "Ramada El Chavo",
@@ -1893,7 +2057,7 @@
     "cuisine": "Mexican / Seafood",
     "lat": 20.6713865,
     "lng": -105.2762474,
-    "description": "Rustic beachside seafood shack known for charcoal-grilled whole fish and traditional coastal preparations.",
+    "description": "Rustic beachside seafood shack known for charcoal-grilled whole fish and traditional coastal preparations. <small style=\"display:block;margin-top:.5em;line-height:1.35;color:inherit;opacity:.82\">Illustrative image — Pescado zarandeado photographed at the Boca de Tomates ramadas (not confirmed at El Chavo); not a photograph of this venue. <a href=\"https://commons.wikimedia.org/wiki/File:Pescado_Sarandeado_Ramadas_Boca_de_Tomates.jpeg\" target=\"_blank\" rel=\"noopener noreferrer\" title=\"Pescado Sarandeado Ramadas Boca de Tomates.jpeg\">Photo: Virota99</a> · <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\" target=\"_blank\" rel=\"noopener noreferrer\">CC BY-SA 4.0</a></small>",
     "address": "Playa Boca de Tomates, 48291, Puerto Vallarta, Jalisco, Mexico",
     "neighborhood": "Boca de Tomates",
     "phone": "+52 322 302 8687",
@@ -1918,7 +2082,15 @@
     "outsidePuertoVallarta": false,
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=Ramada%20El%20Chavo%2C%20Playa%20Boca%20de%20Tomates%2C%2048291%2C%20Puerto%20Vallarta%2C%20Jalisco%2C%20Mexico",
     "events": [],
-    "status": "listed"
+    "status": "listed",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Pescado_Sarandeado_Ramadas_Boca_de_Tomates.jpeg",
+    "imageTitle": "Pescado Sarandeado Ramadas Boca de Tomates.jpeg",
+    "imageCredit": "Virota99",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Pescado_Sarandeado_Ramadas_Boca_de_Tomates.jpeg",
+    "imageScope": "illustrative",
+    "imageCaption": "Illustrative image — Pescado zarandeado photographed at the Boca de Tomates ramadas (not confirmed at El Chavo); not a photograph of this venue."
   },
   {
     "name": "Oyster Grill de La Docena",
@@ -1926,7 +2098,7 @@
     "cuisine": "Seafood / Oyster bar",
     "lat": 20.6113619,
     "lng": -105.2344227,
-    "description": "Malecón seafood destination for oysters, chilled seafood plates and casual drinks with an ocean view.",
+    "description": "Malecón seafood destination for oysters, chilled seafood plates and casual drinks with an ocean view. <small style=\"display:block;margin-top:.5em;line-height:1.35;color:inherit;opacity:.82\">Venue photo — Oyster Grill de La Docena. <a href=\"https://commons.wikimedia.org/wiki/File:PV%2C_Jalisco%2C_Mexico_%282021%29_-_504.jpg\" target=\"_blank\" rel=\"noopener noreferrer\" title=\"PV, Jalisco, Mexico (2021) - 504.jpg\">Photo: Another Believer</a> · <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\" target=\"_blank\" rel=\"noopener noreferrer\">CC BY-SA 4.0</a></small>",
     "address": "Paseo Díaz Ordaz 610, Puerto Vallarta, Jalisco, Mexico",
     "neighborhood": "El Centro",
     "phone": "+52 322 223 0929",
@@ -1952,7 +2124,15 @@
     "outsidePuertoVallarta": false,
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=Oyster%20Grill%20de%20La%20Docena%2C%20Paseo%20D%C3%ADaz%20Ordaz%20610%2C%20Puerto%20Vallarta%2C%20Jalisco%2C%20Mexico",
     "events": [],
-    "status": "listed"
+    "status": "listed",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/PV%2C_Jalisco%2C_Mexico_%282021%29_-_504.jpg/960px-PV%2C_Jalisco%2C_Mexico_%282021%29_-_504.jpg",
+    "imageTitle": "PV, Jalisco, Mexico (2021) - 504.jpg",
+    "imageCredit": "Another Believer",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:PV%2C_Jalisco%2C_Mexico_%282021%29_-_504.jpg",
+    "imageScope": "venue",
+    "imageCaption": "Venue photo — Oyster Grill de La Docena."
   },
   {
     "name": "The Blue Shrimp – Olas Altas",
@@ -1960,7 +2140,7 @@
     "cuisine": "Mexican / Seafood",
     "lat": 20.6026098,
     "lng": -105.2383931,
-    "description": "Colorful beachfront restaurant specializing in several preparations of shrimp and shareable seafood dishes.",
+    "description": "Colorful beachfront restaurant specializing in several preparations of shrimp and shareable seafood dishes. <small style=\"display:block;margin-top:.5em;line-height:1.35;color:inherit;opacity:.82\">Venue photo — The Blue Shrimp – Olas Altas. <a href=\"https://commons.wikimedia.org/wiki/File:The_Blue_Shrimp%2C_Puerto_Vallarta%2C_2021_-_1.jpg\" target=\"_blank\" rel=\"noopener noreferrer\" title=\"The Blue Shrimp, Puerto Vallarta, 2021 - 1.jpg\">Photo: Another Believer</a> · <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\" target=\"_blank\" rel=\"noopener noreferrer\">CC BY-SA 4.0</a></small>",
     "address": "Olas Altas 336, Puerto Vallarta, Jalisco, Mexico",
     "neighborhood": "Zona Romántica",
     "phone": "+52 329 116 7894",
@@ -1986,7 +2166,15 @@
     "outsidePuertoVallarta": false,
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=The%20Blue%20Shrimp%20%E2%80%93%20Olas%20Altas%2C%20Olas%20Altas%20336%2C%20Puerto%20Vallarta%2C%20Jalisco%2C%20Mexico",
     "events": [],
-    "status": "listed"
+    "status": "listed",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/The_Blue_Shrimp%2C_Puerto_Vallarta%2C_2021_-_1.jpg/960px-The_Blue_Shrimp%2C_Puerto_Vallarta%2C_2021_-_1.jpg",
+    "imageTitle": "The Blue Shrimp, Puerto Vallarta, 2021 - 1.jpg",
+    "imageCredit": "Another Believer",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:The_Blue_Shrimp%2C_Puerto_Vallarta%2C_2021_-_1.jpg",
+    "imageScope": "venue",
+    "imageCaption": "Venue photo — The Blue Shrimp – Olas Altas."
   },
   {
     "name": "Tacos On The Street",
@@ -2021,7 +2209,8 @@
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=Tacos%20On%20The%20Street%2C%20Huachinango%209%2C%20Mesa%20Quemada%2C%20La%20Cruz%20de%20Huanacaxtle%2C%20Nayarit%2C%20Mexico",
     "events": [],
     "plusCode": "75GPPJX8+V4",
-    "status": "listed"
+    "status": "listed",
+    "image": ""
   },
   {
     "name": "Tacos y Arrieros MaryPaz",
@@ -2054,7 +2243,8 @@
     "outsidePuertoVallarta": false,
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=Tacos%20y%20Arrieros%20MaryPaz%2C%20Universo%202002-A%2C%20Puerto%20Vallarta%2C%20Jalisco%2C%20Mexico",
     "events": [],
-    "status": "listed"
+    "status": "listed",
+    "image": ""
   },
   {
     "name": "Mariscos 8 Tostadas – Marina",
@@ -2087,7 +2277,8 @@
     "outsidePuertoVallarta": false,
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=Mariscos%208%20Tostadas%20%E2%80%93%20Marina%2C%20Quilla%20s/n%2C%20Local%2028%E2%80%9329%2C%20Puerto%20Vallarta%2C%20Jalisco%2C%20Mexico",
     "events": [],
-    "status": "listed"
+    "status": "listed",
+    "image": ""
   },
   {
     "name": "Tacón de Marlin – Airport",
@@ -2121,7 +2312,8 @@
     "outsidePuertoVallarta": false,
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=Tac%C3%B3n%20de%20Marlin%20%E2%80%93%20Airport%2C%20Blvd.%20Francisco%20Medina%20Ascencio%208106%2C%20Puerto%20Vallarta%2C%20Jalisco%2C%20Mexico",
     "events": [],
-    "status": "listed"
+    "status": "listed",
+    "image": ""
   },
   {
     "name": "Mariscos La Tía Matriz Aeropuerto",
@@ -2157,7 +2349,8 @@
     "status": "listed",
     "aliases": [
       "Mariscos La Tia II"
-    ]
+    ],
+    "image": ""
   },
   {
     "name": "Makai Restaurant",
@@ -2192,7 +2385,8 @@
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=Makai%20Restaurant%2C%20Carretera%20a%20Punta%20de%20Mita%20Km%2015%2C%20Punta%20de%20Mita%2C%20Nayarit%2C%20Mexico",
     "events": [],
     "plusCode": "75GPQG87+2W",
-    "status": "listed"
+    "status": "listed",
+    "image": ""
   },
   {
     "name": "Taco Junior",
@@ -2227,7 +2421,8 @@
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=Taco%20Junior%2C%20QJ4F%2B96%2C%2063732%20La%20Cruz%20de%20Huanacaxtle%2C%20La%20Cruz%20de%20Huanacaxtle%2C%20Nayarit%2C%20Mexico",
     "events": [],
     "plusCode": "75GPQJ4F+96",
-    "status": "listed"
+    "status": "listed",
+    "image": ""
   },
   {
     "name": "ITA Restaurant (formerly La Tienda Grande)",
@@ -2272,7 +2467,8 @@
     "aliases": [
       "ITA by La Tienda Grande",
       "La Tienda Grande"
-    ]
+    ],
+    "image": ""
   },
   {
     "name": "El Barracuda – Punta de Mita",
@@ -2307,6 +2503,855 @@
     "outsidePuertoVallarta": true,
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=El%20Barracuda%20%E2%80%93%20Punta%20de%20Mita%2C%20Privada%20Careyeros%2011%2C%20Punta%20Negra%2C%20Punta%20Negra%2C%20Nayarit%2C%20Mexico",
     "events": [],
-    "status": "listed"
+    "status": "listed",
+    "image": ""
+  },
+  {
+    "name": "Monzón Brewing – Zona Romántica",
+    "type": "bar",
+    "cuisine": "Craft brewery / Taproom",
+    "lat": 20.6029444,
+    "lng": -105.2362278,
+    "description": "Original Monzón taproom serving a rotating selection of locally brewed beers and cocktails. The original location currently allows outside food instead of operating a kitchen. <small style=\"display:block;margin-top:.5em;line-height:1.35;color:inherit;opacity:.82\">Venue photo — Monzón Brewing – Zona Romántica. <a href=\"https://commons.wikimedia.org/wiki/File:Puerto_Vallarta%2C_Jalisco_-_Mexico_%28March_2023%29_-_110.jpg\" target=\"_blank\" rel=\"noopener noreferrer\" title=\"Puerto Vallarta, Jalisco - Mexico (March 2023) - 110.jpg\">Photo: Another Believer</a> · <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\" target=\"_blank\" rel=\"noopener noreferrer\">CC BY-SA 4.0</a></small>",
+    "address": "Venustiano Carranza 239, Puerto Vallarta, Jalisco, Mexico",
+    "neighborhood": "Zona Romántica",
+    "phone": "+52 322 260 9718",
+    "link": "https://monzonbrewing.com/",
+    "sourceUrl": "https://monzonbrewing.com/contact-us",
+    "sourceGuides": [
+      "https://monzonbrewing.com/contact-us",
+      "https://www.arboursabroad.com/puerto-vallarta-breweries/"
+    ],
+    "guideTags": [
+      "craft-beer",
+      "brewery",
+      "brewpub",
+      "taproom",
+      "beer-wine-guide"
+    ],
+    "sourceDate": "2026-12-31",
+    "coordinateSource": "Google Maps place pin",
+    "coordinateSourceUrl": "https://www.google.com/maps/search/?api=1&query=Monz%C3%B3n%20Brewing%20%E2%80%93%20Zona%20Rom%C3%A1ntica%2C%20Venustiano%20Carranza%20239%2C%20Puerto%20Vallarta%2C%20Jalisco%2C%20Mexico",
+    "coordinateMatchedAddress": "Venustiano Carranza 239",
+    "sourceName": "Monzón Brewing – Zona Romántica",
+    "city": "Puerto Vallarta",
+    "state": "Jalisco",
+    "country": "Mexico",
+    "outsidePuertoVallarta": false,
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Monz%C3%B3n%20Brewing%20%E2%80%93%20Zona%20Rom%C3%A1ntica%2C%20Venustiano%20Carranza%20239%2C%20Puerto%20Vallarta%2C%20Jalisco%2C%20Mexico",
+    "events": [],
+    "status": "listed",
+    "plusCode": "75GPJQ37+5G",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Puerto_Vallarta%2C_Jalisco_-_Mexico_%28March_2023%29_-_110.jpg/960px-Puerto_Vallarta%2C_Jalisco_-_Mexico_%28March_2023%29_-_110.jpg",
+    "imageTitle": "Puerto Vallarta, Jalisco - Mexico (March 2023) - 110.jpg",
+    "imageCredit": "Another Believer",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Puerto_Vallarta%2C_Jalisco_-_Mexico_%28March_2023%29_-_110.jpg",
+    "imageScope": "venue",
+    "imageCaption": "Venue photo — Monzón Brewing – Zona Romántica."
+  },
+  {
+    "name": "Monzón Brewing – Chelas y Tacos",
+    "type": "bar",
+    "cuisine": "Craft brewery / Brewpub",
+    "lat": 20.619108,
+    "lng": -105.2304894,
+    "description": "Newer Monzón taproom in Cinco de Diciembre, with a full food menu, locally brewed craft beer and a bar.",
+    "address": "C. Perú 1264, Puerto Vallarta, Jalisco, Mexico",
+    "neighborhood": "5 de Diciembre",
+    "phone": null,
+    "link": "https://monzonbrewing.com/",
+    "sourceUrl": "https://monzonbrewing.com/contact-us",
+    "sourceGuides": [
+      "https://monzonbrewing.com/contact-us"
+    ],
+    "guideTags": [
+      "craft-beer",
+      "brewery",
+      "brewpub",
+      "taproom",
+      "beer-wine-guide"
+    ],
+    "sourceDate": "2026-12-31",
+    "coordinateSource": "Google Maps place pin",
+    "coordinateSourceUrl": "https://www.google.com/maps/search/?api=1&query=Monz%C3%B3n%20Brewing%20%E2%80%93%20Chelas%20y%20Tacos%2C%20C.%20Per%C3%BA%201264%2C%20Puerto%20Vallarta%2C%20Jalisco%2C%20Mexico",
+    "coordinateMatchedAddress": "C. Perú 1264",
+    "sourceName": "Monzón Brewing – Chelas y Tacos",
+    "city": "Puerto Vallarta",
+    "state": "Jalisco",
+    "country": "Mexico",
+    "outsidePuertoVallarta": false,
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Monz%C3%B3n%20Brewing%20%E2%80%93%20Chelas%20y%20Tacos%2C%20C.%20Per%C3%BA%201264%2C%20Puerto%20Vallarta%2C%20Jalisco%2C%20Mexico",
+    "events": [],
+    "status": "listed",
+    "image": ""
+  },
+  {
+    "name": "Los Muertos Brewing – Pizzería",
+    "type": "bar",
+    "cuisine": "Craft brewery / Pizzeria",
+    "lat": 20.6311711,
+    "lng": -105.226512,
+    "description": "Second Los Muertos location on Francisco Villa serving the brewery’s craft beers alongside pizza and casual pub fare. <small style=\"display:block;margin-top:.5em;line-height:1.35;color:inherit;opacity:.82\">Venue photo — Los Muertos Brewing – Pizzería. <a href=\"https://commons.wikimedia.org/wiki/File:Puerto_Vallarta_-_Jalisco_-_March_2023_-_087.jpg\" target=\"_blank\" rel=\"noopener noreferrer\" title=\"Puerto Vallarta - Jalisco - March 2023 - 087.jpg\">Photo: Another Believer</a> · <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\" target=\"_blank\" rel=\"noopener noreferrer\">CC BY-SA 4.0</a></small>",
+    "address": "Av. Francisco Villa 524, Puerto Vallarta, Jalisco, Mexico",
+    "neighborhood": "Olímpica",
+    "phone": "+52 322 225 0416",
+    "link": "https://losmuertosbrewing.com/",
+    "sourceUrl": "https://losmuertosbrewing.com/location/",
+    "sourceGuides": [
+      "https://losmuertosbrewing.com/location/",
+      "https://www.arboursabroad.com/puerto-vallarta-breweries/"
+    ],
+    "guideTags": [
+      "craft-beer",
+      "brewery",
+      "brewpub",
+      "pizza",
+      "beer-wine-guide"
+    ],
+    "sourceDate": "2026-12-31",
+    "coordinateSource": "Google Maps place pin",
+    "coordinateSourceUrl": "https://www.google.com/maps/search/?api=1&query=Los%20Muertos%20Brewing%20%E2%80%93%20Pizzer%C3%ADa%2C%20Av.%20Francisco%20Villa%20524%2C%20Puerto%20Vallarta%2C%20Jalisco%2C%20Mexico",
+    "coordinateMatchedAddress": "Av. Francisco Villa 524",
+    "sourceName": "Los Muertos Brewing – Pizzería",
+    "city": "Puerto Vallarta",
+    "state": "Jalisco",
+    "country": "Mexico",
+    "outsidePuertoVallarta": false,
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Los%20Muertos%20Brewing%20%E2%80%93%20Pizzer%C3%ADa%2C%20Av.%20Francisco%20Villa%20524%2C%20Puerto%20Vallarta%2C%20Jalisco%2C%20Mexico",
+    "events": [],
+    "status": "listed",
+    "plusCode": "75GPJQJF+F9",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Puerto_Vallarta_-_Jalisco_-_March_2023_-_087.jpg/960px-Puerto_Vallarta_-_Jalisco_-_March_2023_-_087.jpg",
+    "imageTitle": "Puerto Vallarta - Jalisco - March 2023 - 087.jpg",
+    "imageCredit": "Another Believer",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Puerto_Vallarta_-_Jalisco_-_March_2023_-_087.jpg",
+    "imageScope": "venue",
+    "imageCaption": "Venue photo — Los Muertos Brewing – Pizzería."
+  },
+  {
+    "name": "El Granero",
+    "type": "bar",
+    "cuisine": "Craft beer / Pub fare",
+    "lat": 20.604563,
+    "lng": -105.234437,
+    "description": "Brick-front craft-beer pub featuring Los Muertos beers and pizza, alongside creative modern pub dishes. It is a beer destination rather than a separate brewing operation.",
+    "address": "C. Francisco I. Madero 333, Puerto Vallarta, Jalisco, Mexico",
+    "neighborhood": "Zona Romántica",
+    "phone": "+52 322 274 9959",
+    "link": "https://granero.com.mx/",
+    "sourceUrl": "https://granero.com.mx/",
+    "sourceGuides": [
+      "https://granero.com.mx/",
+      "https://www.arboursabroad.com/puerto-vallarta-breweries/"
+    ],
+    "guideTags": [
+      "craft-beer",
+      "taproom",
+      "pub",
+      "beer-wine-guide"
+    ],
+    "sourceDate": "2026-12-31",
+    "coordinateSource": "Google Maps Plus Code (cell center)",
+    "coordinateSourceUrl": "https://www.google.com/maps/search/?api=1&query=El%20Granero%2C%20C.%20Francisco%20I.%20Madero%20333%2C%20Puerto%20Vallarta%2C%20Jalisco%2C%20Mexico",
+    "coordinateMatchedAddress": "C. Francisco I. Madero 333",
+    "sourceName": "El Granero",
+    "city": "Puerto Vallarta",
+    "state": "Jalisco",
+    "country": "Mexico",
+    "outsidePuertoVallarta": false,
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=El%20Granero%2C%20C.%20Francisco%20I.%20Madero%20333%2C%20Puerto%20Vallarta%2C%20Jalisco%2C%20Mexico",
+    "events": [],
+    "status": "listed",
+    "plusCode": "75GPJQ38+R6",
+    "image": ""
+  },
+  {
+    "name": "Los Cuentos Taproom",
+    "type": "bar",
+    "cuisine": "Craft brewery / Mexican cuisine",
+    "lat": 20.6351482,
+    "lng": -105.2298631,
+    "description": "Brewery taproom with a rotating assortment of house and guest craft beers, with Mexican-inspired small plates and beer pairings.",
+    "address": "Lucerna 131A, Puerto Vallarta, Jalisco, Mexico",
+    "neighborhood": "Díaz Ordaz",
+    "phone": "+52 322 365 5537",
+    "link": "https://www.cervecerialoscuentos.com/taproom",
+    "sourceUrl": "https://www.cervecerialoscuentos.com/taproom",
+    "sourceGuides": [
+      "https://www.cervecerialoscuentos.com/taproom",
+      "https://www.arboursabroad.com/puerto-vallarta-breweries/"
+    ],
+    "guideTags": [
+      "craft-beer",
+      "brewery",
+      "brewpub",
+      "taproom",
+      "beer-wine-guide"
+    ],
+    "sourceDate": "2026-12-31",
+    "coordinateSource": "Google Maps place pin",
+    "coordinateSourceUrl": "https://www.google.com/maps/search/?api=1&query=Los%20Cuentos%20Taproom%2C%20Lucerna%20131A%2C%20Puerto%20Vallarta%2C%20Jalisco%2C%20Mexico",
+    "coordinateMatchedAddress": "Lucerna 131A",
+    "sourceName": "Los Cuentos Taproom",
+    "city": "Puerto Vallarta",
+    "state": "Jalisco",
+    "country": "Mexico",
+    "outsidePuertoVallarta": false,
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Los%20Cuentos%20Taproom%2C%20Lucerna%20131A%2C%20Puerto%20Vallarta%2C%20Jalisco%2C%20Mexico",
+    "events": [],
+    "status": "listed",
+    "plusCode": "75GPJQPC+33",
+    "image": ""
+  },
+  {
+    "name": "Los Cuentos Jardín",
+    "type": "bar",
+    "cuisine": "Craft beer / Beer garden",
+    "lat": 20.6373937,
+    "lng": -105.2282281,
+    "description": "Separate garden venue from locally brewed Los Cuentos, offering beer in a relaxed outdoor neighborhood setting. Confirm its current opening hours before visiting.",
+    "address": "Yugoslavia 204, Puerto Vallarta, Jalisco, Mexico",
+    "neighborhood": "Versalles",
+    "phone": null,
+    "link": "https://www.cervecerialoscuentos.com/los-cuentos-jardin",
+    "sourceUrl": "https://vallarta.pro/places/ChIJiQ47k9hFIYQRyRKLOuPM3BI",
+    "sourceGuides": [
+      "https://vallarta.pro/places/ChIJiQ47k9hFIYQRyRKLOuPM3BI",
+      "https://www.cervecerialoscuentos.com/"
+    ],
+    "guideTags": [
+      "craft-beer",
+      "beer-garden",
+      "taproom",
+      "beer-wine-guide"
+    ],
+    "sourceDate": "2026-12-31",
+    "coordinateSource": "Google Maps place pin",
+    "coordinateSourceUrl": "https://www.google.com/maps/search/?api=1&query=Los%20Cuentos%20Jard%C3%ADn%2C%20Yugoslavia%20204%2C%20Puerto%20Vallarta%2C%20Jalisco%2C%20Mexico",
+    "coordinateMatchedAddress": "Yugoslavia 204",
+    "sourceName": "Los Cuentos Jardín",
+    "city": "Puerto Vallarta",
+    "state": "Jalisco",
+    "country": "Mexico",
+    "outsidePuertoVallarta": false,
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Los%20Cuentos%20Jard%C3%ADn%2C%20Yugoslavia%20204%2C%20Puerto%20Vallarta%2C%20Jalisco%2C%20Mexico",
+    "events": [],
+    "status": "listed",
+    "plusCode": "75GPJQPC+XP",
+    "image": ""
+  },
+  {
+    "name": "YamBak Puerto Vallarta",
+    "type": "bar",
+    "cuisine": "Craft brewery / Pizza / Rooftop bar",
+    "lat": 20.6114698,
+    "lng": -105.2335462,
+    "description": "Downtown YamBak branch with house craft beers, pizzas and a rooftop terrace near the Malecón.",
+    "address": "Abasolo 169, Puerto Vallarta, Jalisco, Mexico",
+    "neighborhood": "El Centro",
+    "phone": null,
+    "link": "https://www.instagram.com/yambakpv/",
+    "sourceUrl": "https://pvronline.com/negocios/yambak-pv/",
+    "sourceGuides": [
+      "https://pvronline.com/negocios/yambak-pv/",
+      "https://www.arboursabroad.com/puerto-vallarta-breweries/"
+    ],
+    "guideTags": [
+      "craft-beer",
+      "brewery",
+      "brewpub",
+      "rooftop",
+      "beer-wine-guide"
+    ],
+    "sourceDate": "2026-12-31",
+    "coordinateSource": "Google Maps place pin",
+    "coordinateSourceUrl": "https://www.google.com/maps/search/?api=1&query=YamBak%20Puerto%20Vallarta%2C%20Abasolo%20169%2C%20Puerto%20Vallarta%2C%20Jalisco%2C%20Mexico",
+    "coordinateMatchedAddress": "Abasolo 169",
+    "sourceName": "YamBak Puerto Vallarta",
+    "city": "Puerto Vallarta",
+    "state": "Jalisco",
+    "country": "Mexico",
+    "outsidePuertoVallarta": false,
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=YamBak%20Puerto%20Vallarta%2C%20Abasolo%20169%2C%20Puerto%20Vallarta%2C%20Jalisco%2C%20Mexico",
+    "events": [],
+    "status": "listed",
+    "plusCode": "75GPJQ68+HH",
+    "image": ""
+  },
+  {
+    "name": "Cervecería El Terrible",
+    "type": "bar",
+    "cuisine": "Craft nano-brewery / Taproom",
+    "lat": 20.6576684,
+    "lng": -105.2128175,
+    "description": "Small independent Coapinole brewery producing Mexican craft beers. Its retail and taproom schedules can differ; contact the brewery before making a special trip.",
+    "address": "C. 10 de Mayo 494, Puerto Vallarta, Jalisco, Mexico",
+    "neighborhood": "Coapinole",
+    "phone": "+52 322 888 1528",
+    "link": "https://elterrible.mx/",
+    "sourceUrl": "https://elterrible.mx/",
+    "sourceGuides": [
+      "https://elterrible.mx/",
+      "https://www.arboursabroad.com/puerto-vallarta-breweries/"
+    ],
+    "guideTags": [
+      "craft-beer",
+      "brewery",
+      "brewpub",
+      "taproom",
+      "beer-wine-guide"
+    ],
+    "sourceDate": "2026-12-31",
+    "coordinateSource": "Google Maps place pin",
+    "coordinateSourceUrl": "https://www.google.com/maps/search/?api=1&query=Cervecer%C3%ADa%20El%20Terrible%2C%20C.%2010%20de%20Mayo%20494%2C%20Puerto%20Vallarta%2C%20Jalisco%2C%20Mexico",
+    "coordinateMatchedAddress": "C. 10 de Mayo 494",
+    "sourceName": "Cervecería El Terrible",
+    "city": "Puerto Vallarta",
+    "state": "Jalisco",
+    "country": "Mexico",
+    "outsidePuertoVallarta": false,
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Cervecer%C3%ADa%20El%20Terrible%2C%20C.%2010%20de%20Mayo%20494%2C%20Puerto%20Vallarta%2C%20Jalisco%2C%20Mexico",
+    "events": [],
+    "status": "listed",
+    "plusCode": "75GPMQ5P+3V",
+    "visitNote": "Verify public-facing taproom hours directly with the brewery.",
+    "image": ""
+  },
+  {
+    "name": "Vallarta Beer Garden",
+    "type": "bar",
+    "cuisine": "Beer garden / Craft beer / Pub",
+    "lat": 20.699437,
+    "lng": -105.275813,
+    "description": "Outdoor neighborhood beer garden in Nuevo Nayarit featuring craft beer, food, sports and live music. <small style=\"display:block;margin-top:.5em;line-height:1.35;color:inherit;opacity:.82\">Illustrative image — Illustrative beer glasses; not a photograph of this venue. <a href=\"https://commons.wikimedia.org/wiki/File:Glasses_beers.jpg\" target=\"_blank\" rel=\"noopener noreferrer\" title=\"Glasses beers.jpg\">Photo: Jon Sullivan</a> · <a href=\"https://creativecommons.org/publicdomain/mark/1.0/\" target=\"_blank\" rel=\"noopener noreferrer\">Public domain</a></small>",
+    "address": "Av. México 570A, Las Jarretaderas, Nayarit, Mexico",
+    "neighborhood": "Nuevo Nayarit / Las Jarretaderas",
+    "phone": "+52 322 333 0033",
+    "link": "https://vallartabeergarden.com/",
+    "sourceUrl": "https://vallartabeergarden.com/about",
+    "sourceGuides": [
+      "https://vallartabeergarden.com/about",
+      "https://vallartabeergarden.com/visit"
+    ],
+    "guideTags": [
+      "craft-beer",
+      "beer-garden",
+      "pub",
+      "live-music",
+      "beer-wine-guide"
+    ],
+    "sourceDate": "2026-12-31",
+    "coordinateSource": "Google Maps Plus Code (cell center)",
+    "coordinateSourceUrl": "https://www.google.com/maps/search/?api=1&query=Vallarta%20Beer%20Garden%2C%20Av.%20M%C3%A9xico%20570A%2C%20Las%20Jarretaderas%2C%20Nayarit%2C%20Mexico",
+    "coordinateMatchedAddress": "Av. México 570A",
+    "sourceName": "Vallarta Beer Garden",
+    "city": "Las Jarretaderas",
+    "state": "Nayarit",
+    "country": "Mexico",
+    "outsidePuertoVallarta": true,
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Vallarta%20Beer%20Garden%2C%20Av.%20M%C3%A9xico%20570A%2C%20Las%20Jarretaderas%2C%20Nayarit%2C%20Mexico",
+    "events": [],
+    "status": "listed",
+    "plusCode": "75GPMPXF+QM",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Glasses_beers.jpg/960px-Glasses_beers.jpg",
+    "imageTitle": "Glasses beers.jpg",
+    "imageCredit": "Jon Sullivan",
+    "imageLicense": "Public domain",
+    "imageLicenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Glasses_beers.jpg",
+    "imageScope": "illustrative",
+    "imageCaption": "Illustrative image — Illustrative beer glasses; not a photograph of this venue."
+  },
+  {
+    "name": "Cervecería Buclas",
+    "type": "bar",
+    "cuisine": "Craft brewery / Beer garden",
+    "lat": 20.7567524,
+    "lng": -105.3327282,
+    "description": "Independent local brewery and spacious beer garden in Bucerías, serving craft beers, flights and casual food. <small style=\"display:block;margin-top:.5em;line-height:1.35;color:inherit;opacity:.82\">Illustrative image — Illustrative craft-beer tasting flight; not a photograph of this venue. <a href=\"https://commons.wikimedia.org/wiki/File:Beer_Flight.jpg\" target=\"_blank\" rel=\"noopener noreferrer\" title=\"Beer Flight.jpg\">Photo: Wanderstheworld</a> · <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\" target=\"_blank\" rel=\"noopener noreferrer\">CC BY-SA 4.0</a></small>",
+    "address": "5 de Mayo 36, Bucerías, Nayarit, Mexico",
+    "neighborhood": "Flamingos",
+    "phone": "+52 322 132 7621",
+    "link": "https://www.instagram.com/cervezabuclas/?hl=en",
+    "sourceUrl": "https://www.tripadvisor.com.mx/Restaurant_Review-g657267-d26828855-Reviews-Cerveceria_Buclas-Bucerias_Pacific_Coast.html",
+    "sourceGuides": [
+      "https://www.tripadvisor.com.mx/Restaurant_Review-g657267-d26828855-Reviews-Cerveceria_Buclas-Bucerias_Pacific_Coast.html",
+      "https://www.arboursabroad.com/puerto-vallarta-breweries/"
+    ],
+    "guideTags": [
+      "craft-beer",
+      "brewery",
+      "brewpub",
+      "beer-garden",
+      "beer-wine-guide"
+    ],
+    "sourceDate": "2026-12-31",
+    "coordinateSource": "Google Maps place pin",
+    "coordinateSourceUrl": "https://www.google.com/maps/search/?api=1&query=Cervecer%C3%ADa%20Buclas%2C%205%20de%20Mayo%2036%2C%20Bucer%C3%ADas%2C%20Nayarit%2C%20Mexico",
+    "coordinateMatchedAddress": "5 de Mayo 36",
+    "sourceName": "Cervecería Buclas",
+    "city": "Bucerías",
+    "state": "Nayarit",
+    "country": "Mexico",
+    "outsidePuertoVallarta": true,
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Cervecer%C3%ADa%20Buclas%2C%205%20de%20Mayo%2036%2C%20Bucer%C3%ADas%2C%20Nayarit%2C%20Mexico",
+    "events": [],
+    "status": "listed",
+    "plusCode": "75GPQM48+PW",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/9/90/Beer_Flight.jpg",
+    "imageTitle": "Beer Flight.jpg",
+    "imageCredit": "Wanderstheworld",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Beer_Flight.jpg",
+    "imageScope": "illustrative",
+    "imageCaption": "Illustrative image — Illustrative craft-beer tasting flight; not a photograph of this venue."
+  },
+  {
+    "name": "YamBak Sayulita",
+    "type": "bar",
+    "cuisine": "Craft brewery / Brewpub",
+    "lat": 20.8686782,
+    "lng": -105.4408849,
+    "description": "The original YamBak brewpub beside Sayulita’s main square, with house beers, casual food and a lively late-night atmosphere.",
+    "address": "C. Marlín 29, Sayulita, Nayarit, Mexico",
+    "neighborhood": "Centro",
+    "phone": null,
+    "link": "https://www.instagram.com/yambaksayulita/",
+    "sourceUrl": "https://sayulitaguide.com/en/listing/yambak",
+    "sourceGuides": [
+      "https://sayulitaguide.com/en/listing/yambak",
+      "https://www.arboursabroad.com/puerto-vallarta-breweries/"
+    ],
+    "guideTags": [
+      "craft-beer",
+      "brewery",
+      "brewpub",
+      "nightlife",
+      "beer-wine-guide"
+    ],
+    "sourceDate": "2026-12-31",
+    "coordinateSource": "Google Maps place pin",
+    "coordinateSourceUrl": "https://www.google.com/maps/search/?api=1&query=YamBak%20Sayulita%2C%20C.%20Marl%C3%ADn%2029%2C%20Sayulita%2C%20Nayarit%2C%20Mexico",
+    "coordinateMatchedAddress": "C. Marlín 29",
+    "sourceName": "YamBak Sayulita",
+    "city": "Sayulita",
+    "state": "Nayarit",
+    "country": "Mexico",
+    "outsidePuertoVallarta": true,
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=YamBak%20Sayulita%2C%20C.%20Marl%C3%ADn%2029%2C%20Sayulita%2C%20Nayarit%2C%20Mexico",
+    "events": [],
+    "status": "listed",
+    "plusCode": "75GPVH95+FJ",
+    "image": ""
+  },
+  {
+    "name": "Cervecería Artesanal San Pancho",
+    "type": "bar",
+    "cuisine": "Craft beer / Beer bar",
+    "lat": 20.9013672,
+    "lng": -105.4125308,
+    "description": "Small craft-beer bar in San Pancho with rotating taps, burgers, outdoor seating and occasional live music. On-site brewing is not confirmed.",
+    "address": "Calle América Latina 80, esquina Egipto, San Francisco, Nayarit, Mexico",
+    "neighborhood": "San Pancho",
+    "phone": null,
+    "link": "https://www.google.com/maps/search/Cerveceria%2BArtesanal%2BSan%2BPancho%2BBar/",
+    "sourceUrl": "https://www.google.com/maps/search/Cerveceria%2BArtesanal%2BSan%2BPancho%2BBar/",
+    "sourceGuides": [
+      "https://www.google.com/maps/search/Cerveceria%2BArtesanal%2BSan%2BPancho%2BBar/",
+      "https://www.arboursabroad.com/puerto-vallarta-breweries/",
+      "https://thevanabondtales.com/best-bars-in-san-pancho-nayarit/"
+    ],
+    "guideTags": [
+      "craft-beer",
+      "taproom",
+      "beer-bar",
+      "live-music",
+      "beer-wine-guide"
+    ],
+    "sourceDate": "2026-12-31",
+    "coordinateSource": "Google Maps place pin",
+    "coordinateSourceUrl": "https://www.google.com/maps/search/?api=1&query=Cervecer%C3%ADa%20Artesanal%20San%20Pancho%2C%20Calle%20Am%C3%A9rica%20Latina%2080%2C%20esquina%20Egipto%2C%20San%20Francisco%2C%20Nayarit%2C%20Mexico",
+    "coordinateMatchedAddress": "Calle América Latina 80, esquina Egipto",
+    "sourceName": "Cervecería Artesanal San Pancho",
+    "city": "San Francisco",
+    "state": "Nayarit",
+    "country": "Mexico",
+    "outsidePuertoVallarta": true,
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Cervecer%C3%ADa%20Artesanal%20San%20Pancho%2C%20Calle%20Am%C3%A9rica%20Latina%2080%2C%20esquina%20Egipto%2C%20San%20Francisco%2C%20Nayarit%2C%20Mexico",
+    "events": [],
+    "status": "listed",
+    "plusCode": "75GPWH2P+GX",
+    "image": ""
+  },
+  {
+    "name": "Casita & Garden",
+    "type": "bar",
+    "cuisine": "Wine garden / Sake / Small plates",
+    "lat": 20.6037085,
+    "lng": -105.2305198,
+    "description": "Wine and sake garden with guided Mexican wine tastings, small plates, pizza and a leafy courtyard. <small style=\"display:block;margin-top:.5em;line-height:1.35;color:inherit;opacity:.82\">Illustrative image — Illustrative wine table setting; not a photograph of this venue. <a href=\"https://commons.wikimedia.org/wiki/File:Wine_glasses_on_a_table_.jpg\" target=\"_blank\" rel=\"noopener noreferrer\" title=\"Wine glasses on a table .jpg\">Photo: Socket0</a> · <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\" target=\"_blank\" rel=\"noopener noreferrer\">CC BY-SA 3.0</a></small>",
+    "address": "Naranjo 321, Puerto Vallarta, Jalisco, Mexico",
+    "neighborhood": "Zona Romántica",
+    "phone": "+52 322 405 0328",
+    "link": "https://www.casitagarden.com/",
+    "sourceUrl": "https://www.casitagarden.com/wine-tasting",
+    "sourceGuides": [
+      "https://www.casitagarden.com/wine-tasting",
+      "https://outandaboutpv.com/casita-garden-wine-and-sake-opens-as-an-experience-and-event-space/"
+    ],
+    "guideTags": [
+      "wine-bar",
+      "wine-garden",
+      "wine-tasting",
+      "sake",
+      "beer-wine-guide"
+    ],
+    "sourceDate": "2026-12-31",
+    "coordinateSource": "Google Maps place pin",
+    "coordinateSourceUrl": "https://www.google.com/maps/search/?api=1&query=Casita%20%26%20Garden%2C%20Naranjo%20321%2C%20Puerto%20Vallarta%2C%20Jalisco%2C%20Mexico",
+    "coordinateMatchedAddress": "Naranjo 321",
+    "sourceName": "Casita & Garden",
+    "city": "Puerto Vallarta",
+    "state": "Jalisco",
+    "country": "Mexico",
+    "outsidePuertoVallarta": false,
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Casita%20%26%20Garden%2C%20Naranjo%20321%2C%20Puerto%20Vallarta%2C%20Jalisco%2C%20Mexico",
+    "events": [],
+    "status": "listed",
+    "plusCode": "75GPJQ39+FQ",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Wine_glasses_on_a_table_.jpg/500px-Wine_glasses_on_a_table_.jpg",
+    "imageTitle": "Wine glasses on a table .jpg",
+    "imageCredit": "Socket0",
+    "imageLicense": "CC BY-SA 3.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Wine_glasses_on_a_table_.jpg",
+    "imageScope": "illustrative",
+    "imageCaption": "Illustrative image — Illustrative wine table setting; not a photograph of this venue."
+  },
+  {
+    "name": "Di Vino Dante",
+    "type": "bar",
+    "cuisine": "Wine bar / Tapas",
+    "lat": 20.6024996,
+    "lng": -105.2354499,
+    "description": "Wine-led restaurant and tapas bar upstairs from Galleria Dante, pairing wine with food and an artistic courtyard atmosphere. <small style=\"display:block;margin-top:.5em;line-height:1.35;color:inherit;opacity:.82\">Building photograph — Galleria Dante building, which houses Di Vino Dante upstairs. <a href=\"https://commons.wikimedia.org/wiki/File:Puerto_Vallarta_-_March_2023_-_020.jpg\" target=\"_blank\" rel=\"noopener noreferrer\" title=\"Puerto Vallarta - March 2023 - 020.jpg\">Photo: Another Believer</a> · <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\" target=\"_blank\" rel=\"noopener noreferrer\">CC BY-SA 4.0</a></small>",
+    "address": "Basilio Badillo 269A, Puerto Vallarta, Jalisco, Mexico",
+    "neighborhood": "Zona Romántica",
+    "phone": "+52 322 223 3734",
+    "link": "https://www.divinodante.com/",
+    "sourceUrl": "https://www.divinodante.com/",
+    "sourceGuides": [
+      "https://www.divinodante.com/",
+      "https://www.galleriadante.com/about-us.html"
+    ],
+    "guideTags": [
+      "wine-bar",
+      "wine-garden",
+      "tapas",
+      "art",
+      "beer-wine-guide"
+    ],
+    "sourceDate": "2026-12-31",
+    "coordinateSource": "Google Maps place pin",
+    "coordinateSourceUrl": "https://www.google.com/maps/search/?api=1&query=Di%20Vino%20Dante%2C%20Basilio%20Badillo%20269A%2C%20Puerto%20Vallarta%2C%20Jalisco%2C%20Mexico",
+    "coordinateMatchedAddress": "Basilio Badillo 269A",
+    "sourceName": "Di Vino Dante",
+    "city": "Puerto Vallarta",
+    "state": "Jalisco",
+    "country": "Mexico",
+    "outsidePuertoVallarta": false,
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Di%20Vino%20Dante%2C%20Basilio%20Badillo%20269A%2C%20Puerto%20Vallarta%2C%20Jalisco%2C%20Mexico",
+    "events": [],
+    "status": "listed",
+    "plusCode": "75GPJQ27+XR",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Puerto_Vallarta_-_March_2023_-_020.jpg/960px-Puerto_Vallarta_-_March_2023_-_020.jpg",
+    "imageTitle": "Puerto Vallarta - March 2023 - 020.jpg",
+    "imageCredit": "Another Believer",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Puerto_Vallarta_-_March_2023_-_020.jpg",
+    "imageScope": "building",
+    "imageCaption": "Building photograph — Galleria Dante building, which houses Di Vino Dante upstairs."
+  },
+  {
+    "name": "Frida’s Wine Patio",
+    "type": "bar",
+    "cuisine": "Wine patio / Garden",
+    "lat": 20.650062,
+    "lng": -105.231938,
+    "description": "Garden-style wine patio in Tabachines away from the tourist center, with wines and outdoor seating. Public opening hours should be confirmed before visiting. <small style=\"display:block;margin-top:.5em;line-height:1.35;color:inherit;opacity:.82\">Illustrative image — wine on a patio; not a photo of this venue. <a href=\"https://commons.wikimedia.org/wiki/File:Wine_bottle_and_glass_on_patio.jpg\" target=\"_blank\" rel=\"noopener noreferrer\" title=\"Wine bottle and glass on patio.jpg\">Photo: Pjrsoap</a> · <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\" target=\"_blank\" rel=\"noopener noreferrer\">CC BY-SA 4.0</a></small>",
+    "address": "Del Limón 120, Puerto Vallarta, Jalisco, Mexico",
+    "neighborhood": "Tabachines",
+    "phone": null,
+    "link": "https://www.tripadvisor.com/Restaurant_Review-g150793-d17885816-Reviews-Frida_s_Wine_Patio-Puerto_Vallarta.html",
+    "sourceUrl": "https://restaurantguru.com/Fridas-Wine-Patio-Puerto-Vallarta",
+    "sourceGuides": [
+      "https://restaurantguru.com/Fridas-Wine-Patio-Puerto-Vallarta",
+      "https://www.tripadvisor.com/Restaurant_Review-g150793-d17885816-Reviews-Frida_s_Wine_Patio-Puerto_Vallarta.html"
+    ],
+    "guideTags": [
+      "wine-bar",
+      "wine-garden",
+      "beer-wine-guide"
+    ],
+    "sourceDate": "2026-12-31",
+    "coordinateSource": "Google Maps Plus Code (cell center)",
+    "coordinateSourceUrl": "https://www.google.com/maps/search/?api=1&query=Frida%E2%80%99s%20Wine%20Patio%2C%20Del%20Lim%C3%B3n%20120%2C%20Puerto%20Vallarta%2C%20Jalisco%2C%20Mexico",
+    "coordinateMatchedAddress": "Del Limón 120",
+    "sourceName": "Frida’s Wine Patio",
+    "city": "Puerto Vallarta",
+    "state": "Jalisco",
+    "country": "Mexico",
+    "outsidePuertoVallarta": false,
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Frida%E2%80%99s%20Wine%20Patio%2C%20Del%20Lim%C3%B3n%20120%2C%20Puerto%20Vallarta%2C%20Jalisco%2C%20Mexico",
+    "events": [],
+    "status": "listed",
+    "plusCode": "75GPMQ29+26",
+    "visitNote": "Call or confirm opening hours before planning a visit; limited recent visitor reports.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Wine_bottle_and_glass_on_patio.jpg",
+    "imageTitle": "Wine bottle and glass on patio.jpg",
+    "imageCredit": "Pjrsoap",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Wine_bottle_and_glass_on_patio.jpg",
+    "imageScope": "illustrative",
+    "imageCaption": "Illustrative image — wine on a patio; not a photo of this venue."
+  },
+  {
+    "name": "Sayulita Wine & Co.",
+    "type": "bar",
+    "cuisine": "Wine shop / Wine tasting",
+    "lat": 20.8700518,
+    "lng": -105.4367817,
+    "description": "Wine specialist in north Sayulita offering Mexican and international bottles, private tastings, regional cheese and occasional wine-and-jazz programming.",
+    "address": "C. Miramar 51, Sayulita, Nayarit, Mexico",
+    "neighborhood": "Northside",
+    "phone": "+52 322 230 5565",
+    "link": "https://www.sayulitalife.com/business/wine-shop",
+    "sourceUrl": "https://www.sayulitalife.com/business/wine-shop",
+    "sourceGuides": [
+      "https://www.sayulitalife.com/business/wine-shop"
+    ],
+    "guideTags": [
+      "wine-tasting",
+      "wine-shop",
+      "wine-bar",
+      "live-music",
+      "beer-wine-guide"
+    ],
+    "sourceDate": "2026-12-31",
+    "coordinateSource": "Google Maps place pin",
+    "coordinateSourceUrl": "https://www.google.com/maps/search/?api=1&query=Sayulita%20Wine%20%26%20Co.%2C%20C.%20Miramar%2051%2C%20Sayulita%2C%20Nayarit%2C%20Mexico",
+    "coordinateMatchedAddress": "C. Miramar 51",
+    "sourceName": "Sayulita Wine & Co.",
+    "city": "Sayulita",
+    "state": "Nayarit",
+    "country": "Mexico",
+    "outsidePuertoVallarta": true,
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Sayulita%20Wine%20%26%20Co.%2C%20C.%20Miramar%2051%2C%20Sayulita%2C%20Nayarit%2C%20Mexico",
+    "events": [],
+    "status": "listed",
+    "plusCode": "75GPVHC7+27",
+    "image": ""
+  },
+  {
+    "name": "Rubra",
+    "type": "bar",
+    "cuisine": "Wine bar / Contemporary Mexican cuisine",
+    "lat": 20.7478823,
+    "lng": -105.431916,
+    "description": "Wine bar and inventive contemporary restaurant at W Punta de Mita, with a chef-driven menu and a setting for wine-focused dining.",
+    "address": "Carretera Federal La Cruz de Huanacaxtle–Punta de Mita Km 8.5, Punta de Mita, Nayarit, Mexico",
+    "neighborhood": "W Punta de Mita",
+    "phone": null,
+    "link": "https://rubramx.com/eng",
+    "sourceUrl": "https://rubramx.com/eng",
+    "sourceGuides": [
+      "https://rubramx.com/eng"
+    ],
+    "guideTags": [
+      "wine-bar",
+      "wine-focused-dining",
+      "chef-driven",
+      "beer-wine-guide"
+    ],
+    "sourceDate": "2026-12-31",
+    "coordinateSource": "Google Maps place pin",
+    "coordinateSourceUrl": "https://www.google.com/maps/search/?api=1&query=Rubra%2C%20Carretera%20Federal%20La%20Cruz%20de%20Huanacaxtle%E2%80%93Punta%20de%20Mita%20Km%208.5%2C%20Punta%20de%20Mita%2C%20Nayarit%2C%20Mexico",
+    "coordinateMatchedAddress": "Carretera Federal La Cruz de Huanacaxtle–Punta de Mita Km 8.5",
+    "sourceName": "Rubra",
+    "city": "Punta de Mita",
+    "state": "Nayarit",
+    "country": "Mexico",
+    "outsidePuertoVallarta": true,
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Rubra%2C%20Carretera%20Federal%20La%20Cruz%20de%20Huanacaxtle%E2%80%93Punta%20de%20Mita%20Km%208.5%2C%20Punta%20de%20Mita%2C%20Nayarit%2C%20Mexico",
+    "events": [],
+    "status": "listed",
+    "plusCode": "75GPPHX9+56",
+    "image": ""
+  },
+  {
+    "name": "Bar Sanctum",
+    "type": "bar",
+    "cuisine": "Wine / Cocktails / Tapas",
+    "lat": 20.86836,
+    "lng": -105.441543,
+    "description": "Sophisticated Sayulita wine and cocktail bar with tapas, curated wine selections and live music. <small style=\"display:block;margin-top:.5em;line-height:1.35;color:inherit;opacity:.82\">Illustrative image — Illustrative red wine; not a photograph of this venue. <a href=\"https://commons.wikimedia.org/wiki/File:Glas_rode_wijn.jpg\" target=\"_blank\" rel=\"noopener noreferrer\" title=\"Glas rode wijn.jpg\">Photo: Hjzonneveld</a> · <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\" target=\"_blank\" rel=\"noopener noreferrer\">CC BY-SA 4.0</a></small>",
+    "address": "Av. Revolución 56, Sayulita, Nayarit, Mexico",
+    "neighborhood": "Centro",
+    "phone": null,
+    "link": "https://barsanctum.com/",
+    "sourceUrl": "https://www.sayulitalife.com/business/bar-sanctum",
+    "sourceGuides": [
+      "https://www.sayulitalife.com/business/bar-sanctum"
+    ],
+    "guideTags": [
+      "wine-bar",
+      "cocktails",
+      "tapas",
+      "live-music",
+      "beer-wine-guide"
+    ],
+    "sourceDate": "2026-12-31",
+    "coordinateSource": "Google Maps place pin",
+    "coordinateSourceUrl": "https://www.google.com/maps/search/?api=1&query=Bar%20Sanctum%2C%20Av.%20Revoluci%C3%B3n%2056%2C%20Sayulita%2C%20Nayarit%2C%20Mexico",
+    "coordinateMatchedAddress": "Av. Revolución 56",
+    "sourceName": "Bar Sanctum",
+    "city": "Sayulita",
+    "state": "Nayarit",
+    "country": "Mexico",
+    "outsidePuertoVallarta": true,
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Bar%20Sanctum%2C%20Av.%20Revoluci%C3%B3n%2056%2C%20Sayulita%2C%20Nayarit%2C%20Mexico",
+    "events": [],
+    "status": "listed",
+    "plusCode": "75GPVH95+89",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Glas_rode_wijn.jpg/500px-Glas_rode_wijn.jpg",
+    "imageTitle": "Glas rode wijn.jpg",
+    "imageCredit": "Hjzonneveld",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Glas_rode_wijn.jpg",
+    "imageScope": "illustrative",
+    "imageCaption": "Illustrative image — Illustrative red wine; not a photograph of this venue."
+  },
+  {
+    "name": "Viña & Salvatore’s Wine Bar",
+    "type": "bar",
+    "cuisine": "Wine bar / Small plates",
+    "lat": 20.6621004,
+    "lng": -105.2513236,
+    "description": "Marina Vallarta wine bar for tasting wines and lingering over glasses and small plates along the marina.",
+    "address": "Mástil 14, Puerto Vallarta, Jalisco, Mexico",
+    "neighborhood": "Marina Vallarta",
+    "phone": "+52 322 260 9710",
+    "link": "https://www.puertovallarta.net/bars/vina-salvatores-wine-bar/",
+    "sourceUrl": "https://www.puertovallarta.net/bars/vina-salvatores-wine-bar/",
+    "sourceGuides": [
+      "https://www.puertovallarta.net/bars/vina-salvatores-wine-bar/",
+      "https://www.tripadvisor.com/Restaurant_Review-g150793-d23784618-Reviews-Vina_Salvatore_s_Wine_Bar-Puerto_Vallarta.html"
+    ],
+    "guideTags": [
+      "wine-bar",
+      "beer-wine-guide"
+    ],
+    "sourceDate": "2026-12-31",
+    "coordinateSource": "Google Maps place pin",
+    "coordinateSourceUrl": "https://www.google.com/maps/search/?api=1&query=Vi%C3%B1a%20%26%20Salvatore%E2%80%99s%20Wine%20Bar%2C%20M%C3%A1stil%2014%2C%20Puerto%20Vallarta%2C%20Jalisco%2C%20Mexico",
+    "coordinateMatchedAddress": "Mástil 14",
+    "sourceName": "Viña & Salvatore’s Wine Bar",
+    "city": "Puerto Vallarta",
+    "state": "Jalisco",
+    "country": "Mexico",
+    "outsidePuertoVallarta": false,
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Vi%C3%B1a%20%26%20Salvatore%E2%80%99s%20Wine%20Bar%2C%20M%C3%A1stil%2014%2C%20Puerto%20Vallarta%2C%20Jalisco%2C%20Mexico",
+    "events": [],
+    "status": "listed",
+    "plusCode": "75GPMP6X+RF",
+    "image": ""
+  },
+  {
+    "name": "Tapazolli Espresso Wine Bar",
+    "type": "bar",
+    "cuisine": "Wine bar / Coffee / Lounge",
+    "lat": 20.5458381,
+    "lng": -105.2798328,
+    "description": "Contemporary espresso and wine bar at Xalli Beach Club on Vallarta’s south coast, serving wines, craft cocktails and food. Check day-access arrangements with the beach club. <small style=\"display:block;margin-top:.5em;line-height:1.35;color:inherit;opacity:.82\">Illustrative image — Illustrative white wine; not a photograph of this venue. <a href=\"https://commons.wikimedia.org/wiki/File:White_Wine_Glass.jpg\" target=\"_blank\" rel=\"noopener noreferrer\" title=\"White Wine Glass.jpg\">Photo: Jon Sullivan</a> · <a href=\"https://creativecommons.org/publicdomain/mark/1.0/\" target=\"_blank\" rel=\"noopener noreferrer\">Public domain</a></small>",
+    "address": "Carretera a Barra de Navidad Km 9.5, Puerto Vallarta, Jalisco, Mexico",
+    "neighborhood": "South Shore / Xalli Beach Club",
+    "phone": "+52 322 228 0229",
+    "link": "https://xalliclub.com/tapazolli-espresso-wine-bar",
+    "sourceUrl": "https://xalliclub.com/tapazolli-espresso-wine-bar",
+    "sourceGuides": [
+      "https://xalliclub.com/tapazolli-espresso-wine-bar",
+      "https://xalliclub.com/xalli-beach-club"
+    ],
+    "guideTags": [
+      "wine-bar",
+      "coffee",
+      "beach-club",
+      "beer-wine-guide"
+    ],
+    "sourceDate": "2026-12-31",
+    "coordinateSource": "Google Maps place pin",
+    "coordinateSourceUrl": "https://www.google.com/maps/search/?api=1&query=Tapazolli%20Espresso%20Wine%20Bar%2C%20Carretera%20a%20Barra%20de%20Navidad%20Km%209.5%2C%20Puerto%20Vallarta%2C%20Jalisco%2C%20Mexico",
+    "coordinateMatchedAddress": "Carretera a Barra de Navidad Km 9.5",
+    "sourceName": "Tapazolli Espresso Wine Bar",
+    "city": "Puerto Vallarta",
+    "state": "Jalisco",
+    "country": "Mexico",
+    "outsidePuertoVallarta": false,
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Tapazolli%20Espresso%20Wine%20Bar%2C%20Carretera%20a%20Barra%20de%20Navidad%20Km%209.5%2C%20Puerto%20Vallarta%2C%20Jalisco%2C%20Mexico",
+    "events": [],
+    "status": "listed",
+    "plusCode": "75GPGPWC+83",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/White_Wine_Glass.jpg/960px-White_Wine_Glass.jpg",
+    "imageTitle": "White Wine Glass.jpg",
+    "imageCredit": "Jon Sullivan",
+    "imageLicense": "Public domain",
+    "imageLicenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:White_Wine_Glass.jpg",
+    "imageScope": "illustrative",
+    "imageCaption": "Illustrative image — Illustrative white wine; not a photograph of this venue."
+  },
+  {
+    "name": "Ofelia’s Café y Vino",
+    "type": "bar",
+    "cuisine": "Wine bar / Café",
+    "lat": 20.6171158,
+    "lng": -105.2320067,
+    "description": "Small café and wine bar in Cinco de Diciembre with wine and casual food. The currently mapped address is Paraguay 1133; older directories list former addresses.",
+    "address": "Paraguay 1133, Puerto Vallarta, Jalisco, Mexico",
+    "neighborhood": "5 de Diciembre",
+    "phone": "+52 322 135 2485",
+    "link": "https://restaurantguru.com/Ofelias-wine-bar-Puerto-Vallarta-2",
+    "sourceUrl": "https://restaurantguru.com/Ofelias-wine-bar-Puerto-Vallarta-2",
+    "sourceGuides": [
+      "https://restaurantguru.com/Ofelias-wine-bar-Puerto-Vallarta-2"
+    ],
+    "guideTags": [
+      "wine-bar",
+      "coffee",
+      "beer-wine-guide"
+    ],
+    "sourceDate": "2026-12-31",
+    "coordinateSource": "Google Maps place pin",
+    "coordinateSourceUrl": "https://www.google.com/maps/search/?api=1&query=Ofelia%E2%80%99s%20Caf%C3%A9%20y%20Vino%2C%20Paraguay%201133%2C%20Puerto%20Vallarta%2C%20Jalisco%2C%20Mexico",
+    "coordinateMatchedAddress": "Paraguay 1133",
+    "sourceName": "Ofelia’s Café y Vino",
+    "city": "Puerto Vallarta",
+    "state": "Jalisco",
+    "country": "Mexico",
+    "outsidePuertoVallarta": false,
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Ofelia%E2%80%99s%20Caf%C3%A9%20y%20Vino%2C%20Paraguay%201133%2C%20Puerto%20Vallarta%2C%20Jalisco%2C%20Mexico",
+    "events": [],
+    "status": "listed",
+    "plusCode": "75GPJQ89+R5",
+    "visitNote": "Use current Paraguay 1133 map pin; older addresses may be stale.",
+    "image": ""
   }
 ]
